@@ -16,8 +16,11 @@ export async function runNavigationMotion(element,frames,{duration=360}={}) {
   cancelNavigationMotion(element);
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   if(reduced.matches||element.hidden)return true;
+  // A document-length page cannot slide by 100% without moving fixed chrome.
+  const documentPage=element.hasAttribute?.('data-document-page');
+  if(documentPage)frames=frames.map(frame=>({...frame,transform:'none'}));
   const entry={willChange:element.style.willChange};
-  element.style.willChange='transform, opacity';
+  element.style.willChange=documentPage?'opacity':'transform, opacity';
   entry.animation=element.animate(frames,{duration,easing,fill:'both'});
   running.set(element,entry);
   const finish=()=>{if(reduced.matches)entry.animation.finish();};

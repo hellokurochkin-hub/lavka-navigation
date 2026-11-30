@@ -19,7 +19,7 @@ html.phone-preview.keyboard-open .fb-bottom { visibility:hidden; pointer-events:
 html.phone-preview {
   --phone-safe-top:env(safe-area-inset-top,0px);
   --phone-safe-bottom:env(safe-area-inset-bottom,0px);
-  --phone-dock-bottom:max(12px,var(--phone-safe-bottom));
+  --phone-dock-bottom:max(4px,var(--phone-safe-bottom));
   --status-height:var(--phone-safe-top);
   --home-height:var(--phone-safe-bottom);
   -webkit-text-size-adjust:100%;
@@ -49,3 +49,32 @@ html.phone-preview.keyboard-open :is(.app-tabbar,.bottom-dock) { visibility:hidd
   html.phone-preview .km-hero { height:60vh; min-height:180px; }
   html.phone-preview .km-hero>img { height:100%; }
 }
+
+/* Match the real iPhone safe area to the dark shop header, without fake clocks. */
+html.phone-preview, html.phone-preview body { background:#191817; }
+html.phone-preview::before {
+  content:''; position:fixed; inset:0 0 auto; height:var(--phone-safe-top);
+  background:#191817; pointer-events:none; z-index:100;
+}
+
+/* The shop content participates in document flow. Only navigation is fixed. */
+html.phone-document-scroll { height:auto!important; min-height:100%; overflow-x:clip!important; overflow-y:auto!important; overscroll-behavior:auto; }
+html.phone-document-scroll body { position:static; height:auto!important; min-height:100dvh; overflow:visible!important; overscroll-behavior:auto; }
+html.phone-document-scroll :is(.workspace,.device-space,.device,#phone) {
+  position:relative; inset:auto; display:block; height:auto!important;
+  min-height:var(--app-viewport-height,100dvh); overflow:visible; transform:none;
+}
+html.phone-document-scroll #phone>.fabrika-app[data-document-page] {
+  position:relative; inset:auto; min-height:var(--app-viewport-height,100dvh);
+}
+html.phone-document-scroll #phone>.fabrika-app[data-document-page]>.fb-scroll {
+  position:relative; inset:auto; height:auto; min-height:var(--app-viewport-height,100dvh);
+  overflow:visible; overscroll-behavior:auto;
+}
+html.phone-document-scroll .fabrika-app[data-document-page]>:is(.fb-chrome,.fb-header,.fb-suggest,.fb-bottom,.fb-toast) { position:fixed; }
+html.phone-document-scroll .fabrika-app[data-document-page]>.fb-bottom { bottom:0; }
+html.phone-document-scroll :is(.fabrika-modal-root,#product-modal-root,#modal-root,#store-reviews-panel,#market-page,.shop-filter-overlay) {
+  position:fixed; inset:var(--app-viewport-top,0px) 0 auto;
+  height:var(--app-viewport-height,100dvh);
+}
+html.phone-document-scroll.phone-scroll-locked { overflow-y:hidden!important; }

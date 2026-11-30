@@ -2,6 +2,17 @@
 // Separate from Sites deployments; show the latest release and keep older entries here.
 export const prototypeVersions = [
   {
+    "version": "1.4",
+    "date": "2026-11-30",
+    "changes": [
+      "Версия для телефона без рамки",
+      "Лавка открывается по умолчанию",
+      "Публикация на GitHub Pages",
+      "Прокрутка страницы и таббар у нижнего края",
+      "Тёмная верхняя область на телефоне"
+    ]
+  },
+  {
     "version": "1.3",
     "date": "2026-11-26",
     "changes": [
