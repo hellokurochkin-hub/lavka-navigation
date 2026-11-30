@@ -4,7 +4,7 @@ import {shareShop} from './shop-share.js';
 import {STAND_STORE_IDS} from './store-profiles.js?v=20261118-1';
 import {PRODUCT_DETAILS_ENABLED} from './prototype-features.js';
 import {setupNavigationExperiment} from './navigation-experiment.js?v=20261130-3';
-import {setupNavigation, favorites} from './navigation.js?v=20261130-2';
+import {setupNavigation, favorites} from './navigation.js?v=20261130-5';
 import {createProductSheet} from './product-sheet.js?v=20261125-4';
 import {setupProductEntry} from './product-entry.js';
 import {revealPrototype} from './prototype-loading.js?v=5';

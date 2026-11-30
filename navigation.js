@@ -39,6 +39,6 @@ export function setupNavigation({cart,navigate,productSheet,productCard,renderCa
  for(const b of document.querySelectorAll('[data-store-tab]'))b.addEventListener('click',()=>{if(b.dataset.storeTab==='main')scroller.scrollTo({top:0,behavior:'smooth'});else baselineNotice();});
  for(const b of document.querySelectorAll('.favorites-filters button'))b.addEventListener('click',()=>b.setAttribute('aria-pressed',String(b.getAttribute('aria-pressed')!=='true')));
  addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==$('#market-frame').contentWindow)return;if(['open-selected-shop','open-lavka'].includes(e.data?.type)){returnToSelectedShop();scroller.scrollTop=0;}if(e.data?.type==='market-ready')$('#market-page').dataset.ready='true';});
- function show(page){active=page;if(page==='market'&&!$('#market-frame').getAttribute('src'))$('#market-frame').src='market-feed/?screen=home&embedded=1&v=20261130-2'+(document.documentElement.classList.contains('phone-preview')?'&preview=phone':'');sync();syncScroll();}
+ function show(page){active=page;if(page==='market'&&!$('#market-frame').getAttribute('src'))$('#market-frame').src='market-feed/?screen=home&embedded=1&v=20261130-5'+(document.documentElement.classList.contains('phone-preview')?'&preview=phone':'');sync();syncScroll();}
  sync();return{sync,show};
 }

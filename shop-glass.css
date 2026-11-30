@@ -8,7 +8,7 @@
 @media(prefers-reduced-transparency:reduce),(prefers-contrast:more){#phone[data-glass-tabbar=true][data-bottom-close=true] .fb-bottom-close{-webkit-backdrop-filter:none;backdrop-filter:none}}
 [data-glass-tabbar=true]{--glass-fill:rgba(248,248,248,.68);--glass-rim:rgba(255,255,255,.88);--glass-selection:rgba(68,45,13,.08);--glass-shadow:inset 0 0 0 .5px var(--glass-rim),inset 0 -1px 1px #0000000b,0 2px 7px #00000014,0 8px 24px #0000001a}
 #phone[data-glass-tabbar=true] .fb-bottom{height:auto;padding:0 0 20px;background:transparent;border:0;border-radius:0;box-shadow:none;pointer-events:none}
-#phone[data-glass-tabbar=true] .fb-bottom nav,[data-glass-tabbar=true] .app-tabbar-row{position:relative;display:flex;margin:0 20px;padding:2px 8px;height:56px;border:0;border-radius:32px;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(4px) saturate(1.3);backdrop-filter:blur(4px) saturate(1.3);box-shadow:var(--market-tab-shadow);pointer-events:auto}
+#phone[data-glass-tabbar=true] .fb-bottom nav,[data-glass-tabbar=true] .app-tabbar-row{position:relative;display:flex;margin:0 20px;padding:2px 8px;height:56px;border:0;border-radius:32px;background:var(--navigation-glass-fill);-webkit-backdrop-filter:var(--navigation-glass-filter);backdrop-filter:var(--navigation-glass-filter);box-shadow:var(--market-tab-shadow);pointer-events:auto}
 #phone[data-glass-tabbar=true] .fb-bottom nav>button{position:relative;isolation:isolate;min-width:0;height:52px;justify-content:center;border-radius:100px}
 #phone[data-glass-tabbar=true] .fb-bottom nav>button[data-active],[data-glass-tabbar=true] .app-tabbar-row>button[aria-current=page]{background:transparent;box-shadow:none}
 #phone[data-glass-tabbar=true] .fb-home-indicator{position:absolute;bottom:0;width:100%;pointer-events:none}
@@ -56,7 +56,9 @@
 
 /* Reference: market-live-search, Figma 2626:54041 / 2626:53954.
    Keep the current shop destinations, logo glyphs and separate back island. */
-[data-glass-tabbar=true]{--market-tab-shadow:0 8px 20px #0000000f,0 5px 10px #0000000f,0 0 1px #0000001a,inset 0 0 0 1px #ffffff40;--market-secondary:rgba(68,45,13,.08)}
+/* One material for shop navigation, its close island and Market home.
+   The white lower scrim separates the controls from product images without an outer shadow. */
+[data-glass-tabbar=true]{--navigation-glass-fill:rgba(255,255,255,.85);--navigation-glass-filter:blur(4px) saturate(1.3);--navigation-glass-scrim:linear-gradient(180deg,transparent,#fff);--market-tab-shadow:0 0 1px #0000001a,inset 0 0 0 1px #ffffff40;--market-secondary:rgba(68,45,13,.08)}
 #phone[data-glass-tabbar=true] .fb-bottom nav>button[data-active]::before,
 [data-glass-tabbar=true] .app-tabbar-row>button[aria-current=page]::before{content:'';position:absolute;left:50%;top:2px;transform:translateX(-50%);width:min(64px,calc(100% + 4px));height:48px;border-radius:100px;background:var(--market-secondary);z-index:-1}
 /* Four shop tabs: keep the 64×48 selection concentric with the pill ends,
@@ -65,7 +67,7 @@
 #phone[data-glass-tabbar=true] .fb-bottom nav>button{flex:0 1 64px;width:64px;height:48px;padding:0}
 #phone[data-glass-tabbar=true] .fb-bottom nav>button[data-active]::before{top:0;width:100%;height:48px;border-radius:24px}
 [data-glass-tabbar=true] .app-tabbar-row>button{position:relative;isolation:isolate;height:52px}
-#phone[data-glass-tabbar=true][data-bottom-close=true] .fb-bottom-close{background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(4px) saturate(1.3);backdrop-filter:blur(4px) saturate(1.3);box-shadow:var(--market-tab-shadow)}
+#phone[data-glass-tabbar=true][data-bottom-close=true] .fb-bottom-close{background:var(--navigation-glass-fill);-webkit-backdrop-filter:var(--navigation-glass-filter);backdrop-filter:var(--navigation-glass-filter);box-shadow:var(--market-tab-shadow)}
 .fb-cart-preview{display:none}
 #phone[data-glass-tabbar=true] .fb-cart-preview:not([hidden]){display:block;height:122px;margin:0 20px 4px;border-radius:28px;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(40px) saturate(1.3);backdrop-filter:blur(40px) saturate(1.3);box-shadow:0 8px 20px #0000000f,0 5px 10px #0000000f,0 0 1px #0000001a;pointer-events:auto;overflow:hidden;color:#191817;font-variant-numeric:lining-nums proportional-nums;animation:shop-cart-preview-in 180ms ease-out}
 .fb-cart-preview-content{height:66px;padding:18px 50px 8px 18px;display:flex;align-items:center;gap:10px;position:relative}
@@ -97,5 +99,6 @@
 #phone .fabrika-app .fb-bottom.has-cart-preview>.fb-delivery{display:none}
 
 /* Keep the glass material without the dark outer halo around the lower dock. */
-#phone[data-glass-tabbar=true] .fb-bottom{--glass-shadow:none;--market-tab-shadow:none}
+#phone[data-glass-tabbar=true] .fb-bottom{--glass-shadow:none;--shop-dock-inset:20px;background:var(--navigation-glass-scrim) bottom/100% calc(56px + var(--shop-dock-inset)) no-repeat}
+html.phone-preview #phone[data-glass-tabbar=true] .fb-bottom{--shop-dock-inset:var(--phone-dock-bottom,20px)}
 #phone[data-glass-tabbar=true] .fb-cart-preview:not([hidden]){box-shadow:none}
