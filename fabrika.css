@@ -1,0 +1,140 @@
+/* User's Figma 2108:130257. Local web adapters; no native Urban package import. */
+.fabrika-app{position:absolute;inset:0;z-index:21;background:white;color:#191817;font-family:'YS Text',sans-serif;font-synthesis:none;font-feature-settings:'lnum' 1,'pnum' 1;--fb-top:54px}
+.fabrika-app button{cursor:pointer;font-family:inherit}.fabrika-app button:disabled{cursor:default}.fabrika-app img{display:block;flex:none}.fabrika-app h1,.fabrika-app h2,.fabrika-app h3,.fabrika-app p{margin:0}.fabrika-app b,.fabrika-app strong{font-weight:700}
+.fb-status{height:54px;position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;z-index:5;background:#fff}.fb-status .dynamic-island{position:absolute;top:9px;left:50%;transform:translateX(-50%)}.fb-header{position:absolute;top:var(--fb-top);left:0;right:0;z-index:4;background:white}.fb-toolbar{display:flex;align-items:center;gap:6px;height:56px;padding:8px 16px}.fb-toolbar-button{width:40px;height:40px;flex:none;display:grid;place-items:center;background:transparent;border:0;border-radius:20px;padding:10px}.fb-search{display:flex;align-items:center;gap:8px;min-width:0;flex:1;height:40px;background:rgba(68,45,13,.08);border-radius:20px;padding:0 12px}.fb-search input{width:100%;min-width:0;height:40px;padding:0;border:0;outline:0;background:transparent;color:#191817;font:400 16px/18px 'YS Text';letter-spacing:-.04px;appearance:none}.fb-search input::-webkit-search-cancel-button{display:none}.fb-search input::placeholder{color:rgba(29,25,19,.51)}
+.fb-dark .fb-status,.fb-dark .fb-header{background:#191817}.fb-dark .fb-status>img,.fb-dark .fb-toolbar-button>img,.fb-dark .fb-search>img{filter:brightness(0) invert(1)}.fb-dark .fb-search{background:rgba(248,247,245,.12)}.fb-dark .fb-search input{color:#f8f7f5}.fb-dark .fb-search input::placeholder{color:rgba(248,247,245,.54)}
+.fb-scroll{position:absolute;inset:calc(var(--fb-top) + 56px) 0 0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:100px}.fb-scroll::-webkit-scrollbar,.fb-stats::-webkit-scrollbar,.fb-filters::-webkit-scrollbar{display:none}.fb-home{padding-top:4px;background:#191817}.fb-home-cap{background:white;border-radius:24px 24px 0 0;overflow:hidden}.fb-shop{height:88px;display:flex;gap:16px;padding:16px 16px 0;align-items:center}.fb-shop>img{flex:none;border-radius:16px;object-fit:contain}.fb-shop-body{min-width:0;flex:1}.fb-shop h1{font-size:20px;line-height:22px;letter-spacing:-.2px;font-weight:700;white-space:nowrap}.fb-shop p{font-size:11px;line-height:12px;color:rgba(29,25,19,.51);margin-top:2px!important;white-space:nowrap}.fb-stats{display:flex;gap:20px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;margin-top:8px;white-space:nowrap;max-width:100%}.fb-stats>span{display:flex;flex-direction:column;gap:0;flex:none}.fb-stats b{display:flex;align-items:start;gap:2px;font-size:13px;line-height:14px;font-weight:700!important}.fb-stats small{font-size:11px;line-height:12px;color:#191817}.fb-shop{font-feature-settings:"lnum" 1,"pnum" 1}
+.fb-store-tabs{position:relative;height:49px;display:flex;align-items:end;gap:20px;padding:16px 16px 1px;border:0}
+/* Figma 2366:91635. A filled 1px line avoids border rounding under layout zoom. */
+.fb-store-tabs::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(68,45,13,.08);pointer-events:none}.fb-store-tabs button{height:32px;border:0;padding:6px 0 10px;background:none;font-size:13px;line-height:16px;white-space:nowrap;color:rgba(29,25,19,.51);position:relative}.fb-store-tabs button[aria-current]{color:#191817;font-weight:500}.fb-store-tabs button[aria-current]:after{position:absolute;content:'';height:3px;border-radius:2px 2px 0 0;background:#191817;left:2px;right:2px;bottom:0}.fb-brands{height:112px;display:flex;justify-content:space-between;padding:16px 32px 0;background:#fff}.fb-brands button{display:flex;flex-direction:column;align-items:center;gap:6px;width:75px;height:96px;padding:0;border:0;background:none;font-size:11px;line-height:13px;font-weight:500}.fb-brands img{border-radius:16px;object-fit:cover}.fb-filters{background:white;display:flex;align-items:center;gap:4px;height:48px;padding:12px 16px 8px;overflow:auto;scrollbar-width:none}.fb-filters button{flex:none;height:28px;border:1px solid rgba(49,34,12,.16);border-radius:14px;background:white;padding:0 10px;font-size:13px;line-height:14px;white-space:nowrap}.fb-filters button:nth-child(-n+2){width:40px;padding:0;display:grid;place-items:center}.fb-filters button[aria-pressed=true]{background:#f5f3f1}.fb-filters .sort-icon img{width:7.5px;height:12.06px}.fb-filters button:disabled{color:#191817}
+.fb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0 4px;gap:0;background:white}.fb-card{padding:6px 4px 12px;border-radius:18px;min-width:0;cursor:pointer}.fb-gallery{aspect-ratio:174/248}.fb-photo{aspect-ratio:174/232;position:relative;background:#faf8f7;border-radius:13px}.fb-photo>img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;border-radius:13px}.fb-heart{position:absolute;top:8px;right:8px;width:24px;height:24px;border:0;padding:0;background:none}.fb-add{position:absolute;bottom:-2px;right:-2px;display:grid;place-items:center;width:44px;height:44px;background:#fd0;border:2px solid white;border-radius:13px;padding:8px}.fb-dots{display:flex;align-items:center;justify-content:center;gap:5px;height:16px;padding:4px 8px}.fb-card-copy{padding:0 6px 2px}.fb-price{height:25px;padding-bottom:5px;display:flex;align-items:flex-end;color:#266e38;white-space:nowrap}.fb-price-value{display:flex;align-items:baseline;gap:2.5px}.fb-price-value>b{font-size:20px;line-height:22px;letter-spacing:-.2px}.fb-price-value>strong{font-size:16px;line-height:18px;letter-spacing:-.04px}.fb-pay{display:flex;align-items:center;height:16px}.fb-price-space{flex:none;width:4px;font:400 11px/12px "YS Text";letter-spacing:.11px}.fb-pay .fb-price-space{letter-spacing:0}.fb-price small{width:17px;font-size:9px;line-height:10px;letter-spacing:.045px}.fb-card-copy>p{font-size:13px;line-height:15px;font-weight:400;height:30px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:0;margin-bottom:0}
+.fb-shop-compact{height:48px;padding:0;align-items:center}.fb-shop-compact>img{border-radius:8px}.fb-shop-compact p{font-size:13px;line-height:14px;margin-top:4px!important}.fb-listing-head{padding:0 16px 8px}.fb-listing-head .fb-filters{height:40px;padding:12px 0 0;margin-right:-16px}.fb-view-title{font-size:20px;line-height:22px;padding:12px 16px 16px;font-weight:700}.fabrika-app[data-view=favorites] .fb-scroll,.fabrika-app[data-view=reviews] .fb-scroll{top:calc(var(--fb-top) + 106px)}
+.fb-bottom{position:absolute;bottom:0;left:0;right:0;height:82px;background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -1px 10px #0000000d;z-index:6;transition:transform 180ms ease,opacity 180ms ease}.fb-bottom[data-visible=false]{transform:translateY(100%);opacity:0;pointer-events:none}.fb-bottom nav{height:48px;display:flex}.fb-bottom button{flex:1;display:flex;justify-content:center;align-items:center;position:relative;height:48px;border:0;background:none;padding:12px}.fb-bottom button img{filter:none;opacity:1}.fb-bottom button[data-active] img{filter:brightness(0);opacity:.75}.fb-bottom .tab-icon .count-badge{top:0}.fb-home-indicator{height:34px;position:relative}.fb-home-indicator>span{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:144px;height:5px;border-radius:100px;background:#191817}.fb-empty{padding:64px 24px;text-align:center;font-size:16px;line-height:20px;color:#8a8885}
+.fb-cart{padding:12px 16px 16px}.fb-cart>h2{font-size:24px;line-height:26px;margin-bottom:16px!important}.fb-cart>h2>span{color:#8a8885;font-size:16px;font-weight:400}.fb-cart-store{background:#f5f3f1;border-radius:24px;padding:12px}.fb-cart-store>h3{display:flex;align-items:center;gap:8px;font-size:16px;line-height:18px;margin-bottom:16px!important}.fb-cart-store>h3>img{border-radius:8px}.fb-cart-item{display:flex;gap:16px;min-height:156px;margin-bottom:8px}.fb-cart-image{width:112px;height:148px;flex:none;padding:0;border:2px solid white;border-radius:9px;overflow:hidden;background:#faf8f7}.fb-cart-image img{width:100%;height:100%;object-fit:contain}.fb-cart-item>div{flex:1;min-width:0}.fb-cart-name{padding:8px 0 0;border:0;text-align:left;background:none;font-size:13px;line-height:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.fb-cart-price{font-size:16px;line-height:18px;color:#266e38;font-weight:700;margin-top:8px!important}.fb-cart-item p:not(.fb-cart-price){font-size:11px;line-height:14px;color:#8a8885;margin-top:8px!important}.fb-counter{display:flex;align-items:center;justify-content:space-between;width:106px;height:32px;border-radius:10px;background:#e8e5e1;margin-top:20px;margin-left:auto;font-size:13px}.fb-counter button{width:32px;height:32px;background:none;border:0;padding:0;font-size:20px}.fb-total{display:flex;justify-content:space-between;font-size:20px;line-height:24px;margin:24px 0}.fb-checkout,.fb-empty-cart button{background:#fd0;border:0;border-radius:16px;width:100%;height:48px;font-size:16px;line-height:18px}.fb-empty-cart{text-align:center;padding:60px 8px}.fb-empty-cart h3{font-size:22px}.fb-empty-cart p{font-size:16px;color:#8a8885;margin:16px 0 24px!important}
+.fb-filter-menu{position:absolute;inset:auto 0 0;background:#fff;box-shadow:0 -200px 0 200px #0006;border-radius:24px 24px 0 0;z-index:10;padding:16px 16px 40px}.fb-filter-menu button{display:block;background:none;border:0;padding:12px 0;text-align:left;font-size:16px;line-height:20px}.fb-filter-menu button:first-child{float:right}.fb-filter-menu h2{font-size:24px;padding:12px 0}.fb-toast{position:absolute;z-index:15;left:16px;right:16px;bottom:110px;padding:14px 18px;border-radius:16px;background:#191817;color:#fff;font-size:14px;line-height:18px}
+.fabrika-modal-root{position:absolute;inset:0;z-index:40;pointer-events:none}.fabrika-modal-root>*{pointer-events:auto}
+.phone-preview .fabrika-app{--fb-top:env(safe-area-inset-top,0px)}.phone-preview .fb-status{display:none}.phone-preview .fb-home-indicator{display:none}.phone-preview .fb-bottom{height:calc(48px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-reduced-motion:reduce){.fb-bottom{transition:none}}
+
+/* One opaque backing for status + toolbar: no independently resizing white seam. */
+.fb-chrome{position:absolute;inset:0 0 auto;height:calc(var(--fb-top) + 56px);z-index:3;background:var(--fb-nav-bg,#191817);pointer-events:none}
+.fabrika-app .fb-status,.fabrika-app .fb-header{background:transparent}
+.fabrika-app .fb-status>img,.fabrika-app .fb-toolbar-button>img,.fabrika-app .fb-search>img{filter:brightness(0) invert(var(--fb-nav-invert,1))}
+.fabrika-app .fb-search{background:var(--fb-search-bg,#343332)}
+.fabrika-app .fb-search input{color:var(--fb-nav-fg,#f8f7f5)}
+.fabrika-app .fb-search input::placeholder{color:var(--fb-nav-muted,#939290)}
+.fabrika-app[data-view=catalog] .fb-scroll{background:var(--fb-nav-bg,#191817)}
+.fb-home{background:var(--fb-nav-bg,#191817)}
+.fb-view-title{background:white}
+.fb-toolbar{height:56px;padding:8px 16px}
+/* Figma 2292:58204 · _toolbar/button h40 / Secondary / Default. */
+.fabrika-app:is([data-view=catalog],[data-section-header=true]) .fb-toolbar>.fb-toolbar-button{width:40px;padding:10px;background:rgba(248,247,245,.12)}
+/* Suggest is a light page even when entered from the dark catalog toolbar. */
+.fb-listing-head{height:48px;padding:0 16px;background:#fff}
+.fb-listing-filters{position:sticky;top:-48px;z-index:2;transition:top 180ms ease;background:white}
+.fb-listing-filters .fb-filters{height:48px;padding:12px 16px 8px}
+.fabrika-app[data-filters-revealed=true] .fb-listing-filters{top:-8px}
+.fabrika-app .fb-filters button:disabled{opacity:1;color:#191817;cursor:default}
+.fabrika-app .fb-filters .fb-filter-placeholder:disabled{opacity:.45}
+@media(prefers-reduced-motion:reduce){.fb-listing-filters{transition:none}}
+
+#store-reviews-panel{position:absolute;inset:0;z-index:45;background:#000}#store-reviews-panel[hidden]{display:block!important;visibility:hidden;pointer-events:none}#store-reviews-frame{width:100%;height:100%;border:0;display:block;background:#000}
+
+/* Store profiles use the same retained component tree and navigation. */
+.fb-banners{display:flex;gap:8px;overflow:auto;scrollbar-width:none;padding:12px 16px 4px;background:white;scroll-snap-type:x mandatory}
+.fb-banners:empty{display:none}.fb-banners>img{width:361px;height:153px;flex:none;object-fit:cover;border-radius:16px;scroll-snap-align:center}
+.fb-favorite-filters{height:48px;padding:12px 16px 8px;display:flex;gap:4px;background:#fff}
+.fb-favorite-filters button{border:1px solid rgba(49,34,12,.16);border-radius:14px;background:#fff;height:28px;padding:0 10px;font-size:13px;line-height:14px;opacity:1}
+.fabrika-app[data-view=favorites] .fb-scroll{top:calc(var(--fb-top) + 56px)}
+.fb-rating,.fb-arrival{font-size:11px;line-height:12px;margin-top:3px;display:flex;align-items:center;gap:3px}.fb-arrival{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fabrika-app[data-view=cart] .fb-scroll{overflow:visible;bottom:82px;padding:0}
+.fb-cart{position:absolute;inset:0;padding:0}.fb-cart .cart-store-logo{border-radius:10px;object-fit:contain}
+.fb-cart [data-cart-action=clear-cart]{margin-left:auto;width:40px;height:32px}.fb-cart [data-cart-action=share-cart]{margin-left:-8px;width:40px;height:32px}
+.fb-cart .cart-item-name{-webkit-line-clamp:2;line-clamp:2;max-height:30px}
+.fb-cart .cart-item .arrival b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:500}
+.fb-bottom.has-delivery{height:auto}.fb-delivery{height:auto}.fb-bottom.has-delivery nav{height:48px}
+
+.fabrika-app:not([data-view=favorites]) .fb-favorite-meta{display:none}
+.fb-favorite-meta .favorite-meta,.fb-favorite-meta .favorite-delivery{height:16px;padding:2px 0;line-height:12px;overflow:hidden;white-space:nowrap}
+.fb-favorite-meta .favorite-delivery>span{overflow:hidden;text-overflow:ellipsis}
+.fb-favorite-meta .favorite-meta>span{font-weight:400}
+.fabrika-app[data-view=favorites] .fb-card-copy{padding-bottom:0}
+.fabrika-app[data-view=favorites] .fb-card-copy>p{margin-bottom:2px!important}
+.fabrika-app[data-view=favorites] .fb-favorite-filters button{padding-inline:14px;min-width:56px}
+.fabrika-app[data-view=favorites] .fb-card[data-fb-product=oil] .fb-photo>img{object-fit:cover}
+
+.fabrika-app .fb-cart .checkout-button{bottom:13.5px}
+
+.fabrika-app[data-view=favorites] .fb-toolbar{height:48px;padding-bottom:0}.fabrika-app[data-view=favorites] .fb-chrome{height:calc(var(--fb-top) + 48px)}.fabrika-app[data-view=favorites] .fb-scroll{top:calc(var(--fb-top) + 48px)}
+
+
+
+/* Compact external store picker. One fixed-size chevron, independent of OS menus. */
+.scenario-store{position:relative;display:block;width:160px;margin-top:12px}
+.scenario-store-trigger{display:flex;align-items:center;justify-content:space-between;gap:12px;width:160px;height:32px;padding:0 10px 0 12px;border:0;border-radius:10px;background:#f2f2f2;color:#242424;font:400 11px/16px 'YS Text',sans-serif;transition:background-color 150ms ease}
+.scenario-store-trigger:hover,.scenario-store-trigger[aria-expanded=true]{background:#eaeaea}
+.scenario-store-trigger>img{flex:none;width:12px;height:12px;transition:transform 150ms ease}
+.scenario-store-trigger[aria-expanded=true]>img{transform:rotate(180deg)}
+.scenario-store-menu{position:absolute;top:38px;left:0;z-index:100;width:184px;padding:4px;border:1px solid #0000000a;border-radius:12px;background:#fff;box-shadow:0 4px 20px #00000014,0 1px 3px #0000000a}
+.scenario-store-menu button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;height:32px;padding:0 8px;border:0;border-radius:8px;background:transparent;text-align:left;font:400 11px/16px 'YS Text',sans-serif}
+.scenario-store-menu button:hover,.scenario-store-menu button:focus-visible{background:#f5f5f5;outline:none}
+.scenario-store-menu button[aria-selected=true]{background:#f2f2f2}
+.scenario-store-menu button>img{flex:none;visibility:hidden}
+.scenario-store-menu button[aria-selected=true]>img{visibility:visible}
+.scenario-store-trigger:focus-visible{outline:2px solid #191817;outline-offset:3px}
+
+/* Cart uses its original address/actions header; empty cart has no toolbar. */
+.fabrika-app[data-view=cart] .fb-chrome{height:var(--fb-top)}
+.fabrika-app[data-view=cart] .fb-scroll{top:var(--fb-top)}
+
+/* Match every backing layer to the dark viewer at fractional iframe sizes. */
+#phone:has(>#store-reviews-panel:not([hidden])){background:#000}
+#phone:has(>#store-reviews-panel:not([hidden]))>#app-surface,
+#phone:has(>#store-reviews-panel:not([hidden]))>#fabrika-app{visibility:hidden}
+
+/* Bleed behind the PNG aperture so fractional layout zoom cannot expose the
+   white desktop scene along the screen edge. No change to product geometry. */
+html:not(.phone-preview) .device::before { content:''; position:absolute; left:calc(var(--frame-width) - 1px); top:calc(var(--frame-inset-y) - 1px); width:calc(var(--screen-width) + 2px); height:calc(var(--screen-height) + 2px); border-radius:calc(var(--screen-radius) + 1px); background:#000; pointer-events:none; }
+html:not(.phone-preview) .viewport { background:#000; }
+
+/* OFF changes the navigation, never the selected store or its component tree. */
+.fabrika-app[data-navigation=legacy][data-view=catalog] .fb-chrome{height:var(--fb-top)}
+.fabrika-app[data-navigation=legacy][data-view=catalog] .fb-scroll{top:var(--fb-top)}
+.fabrika-app[data-navigation=legacy] .fb-home{padding-top:0}
+.fabrika-app[data-navigation=legacy] .fb-home-cap{border-radius:0}
+.fb-legacy-address{padding-top:0}
+.fb-legacy-address>button{border:0}
+.fb-legacy-address .fb-legacy-exit{height:24px;margin-top:5px;border:1px solid rgba(49,34,12,.16);border-radius:50%;position:relative}
+.fb-legacy-exit:after{content:'';position:absolute;inset:-8px}
+.fb-legacy-search{padding:16px 16px 0}
+.fb-legacy-search .fb-search,.fb-legacy-search .fb-search input{height:32px}
+.fb-legacy-search .fb-search{border-radius:16px;padding:0 10px;gap:6px}
+.fb-legacy-search .fb-search input{font-size:13px;line-height:14px}
+
+/* Explicitly requested advertising placeholders; product cards remain untouched. */
+.fb-ad-slot{min-width:0;padding:6px 4px 12px}
+.fb-ad{display:grid;place-items:center;width:100%;aspect-ratio:174/232;border:0;border-radius:13px;background:#e8e7e5;color:#6c6b69;font:400 12px/16px "YS Text",sans-serif;cursor:pointer}
+.fb-ad:focus-visible{outline:2px solid #191817;outline-offset:2px}
+
+.fb-product-title{display:inline;padding:0;border:0;background:transparent;text-align:inherit;font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer}
+/* Figma 203:7788 / 203:6937. _toolbar/button: s40, Floating, Solo + Group.
+   Icons are unmodified 20×20 SVG exports; Shadow/Bottom/Normal・Hard. */
+.km-toolbar{position:absolute;z-index:7;top:12px;left:12px;right:12px;height:40px;display:flex;align-items:center;gap:12px;pointer-events:none;--km-toolbar-shadow:0 0 1px rgba(0,0,0,.1),0 3px 6px rgba(0,0,0,.1)}
+.km-toolbar-group,.km-toolbar-solo{position:relative;flex:none;border:0;border-radius:20px;background:var(--basic-background-bg-floating,#fff);box-shadow:var(--km-toolbar-shadow);pointer-events:auto}
+.km-toolbar-group::after,.km-toolbar-solo::after{content:"";position:absolute;inset:0;border:1px solid var(--basic-static-control-secondary-invert-static,rgba(255,255,255,.15));border-radius:inherit;pointer-events:none}
+.km-toolbar-solo{display:grid;place-items:center;width:40px;height:40px;padding:10px}
+.km-toolbar-group{display:flex;width:80px;height:40px;margin-left:auto;padding:2px 4px}
+.km-toolbar-group>button{display:grid;place-items:center;flex:none;width:36px;height:36px;padding:8px;border:0;border-radius:18px;background:transparent}
+.km-toolbar img{display:block;flex:none}
+.km-toolbar button:focus-visible{outline:2px solid #191817;outline-offset:2px}
+
+.km-offer-compact{height:52px;padding:12px 16px}
+.km-offer-compact .km-offer-pay{align-self:flex-end;padding-bottom:1px;margin-bottom:2px}
+
+.fabrika-modal-root .km-brand{font:inherit;font-weight:700;text-transform:none;font-variation-settings:normal}
+
+/* Dark shop roots have one exit; white internal navigation keeps Back + Share. */
+.fabrika-app.fb-dark .fb-toolbar>[data-fb-back]{display:none!important}
+[data-fb-header-action=close]>.fb-share-icon,
+[data-fb-header-action=share]>.fb-share-cross{display:none}
+.fb-toolbar [data-fb-header-action=share]>.fb-share-icon{filter:brightness(0)}

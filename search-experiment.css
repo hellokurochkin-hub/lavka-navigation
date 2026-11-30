@@ -1,0 +1,45 @@
+/* Search UI is copied from «Полка обзоров», scoped to this retained surface. */
+#phone[data-search-mode] #app-surface > :not(#coffee-serp){visibility:hidden;pointer-events:none}
+#coffee-serp{position:absolute;inset:0;z-index:10;background:#fff;color:#191817;--secondary:#f5f3f1;--muted:rgba(29,25,19,.51);font:400 13px/15px 'YS Text';font-synthesis:none;font-feature-settings:'lnum' 1,'pnum' 1}
+#coffee-serp button,#coffee-serp input{font:inherit;color:inherit}
+#coffee-serp button{border:0;padding:0;background:none;cursor:pointer}
+#coffee-serp b,#coffee-serp strong{font-weight:700}
+#coffee-serp .status-bar{position:absolute;inset:0 0 auto;height:var(--status-height);z-index:12;pointer-events:none;background:white}
+#coffee-serp > .home-indicator{position:absolute;inset:auto 0 0;z-index:15;pointer-events:none}
+#coffee-serp .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0 10px}
+#coffee-serp .search-card{min-width:0}
+#coffee-serp .product-media{position:relative;width:100%;overflow:visible}
+#coffee-serp .product-link{display:block;width:100%;height:100%;overflow:hidden}
+#coffee-serp .product-link img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+#coffee-serp .favorite{position:absolute;width:24px;height:24px}
+#coffee-serp .favorite[aria-pressed=true]{background:#ffdedc;border-radius:50%}
+#coffee-serp .basket{position:absolute;display:grid;place-items:center}
+#coffee-serp .pagination{display:flex;align-items:center;justify-content:center}
+#coffee-serp .product-price{display:flex;white-space:nowrap;padding:0}
+#coffee-serp .product-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#coffee-serp .rating span{overflow:hidden;text-overflow:ellipsis}
+#coffee-serp .lavka-seller{position:relative;display:flex;align-items:center;min-height:19px;padding:5px 0 2px 14px;font:400 11px/12px 'YS Text';color:#191817}
+#coffee-serp .lavka-seller img{position:absolute;left:-3px;top:calc(50% + .5px);transform:translateY(-50%);width:16px;height:16px}
+#coffee-serp .tab-cart-count{position:absolute;top:1px;margin-left:20px;min-width:14px;height:14px;padding:0 3px;border-radius:8px;background:#ff5e36;color:#fff;font:500 9px/14px 'YS Text'}
+#coffee-serp .app-tabbar-row button{position:relative}
+#coffee-serp .empty-search{padding:50px 24px;text-align:center;line-height:22px}
+.phone-preview #coffee-serp>.status-bar{display:none}
+.phone-preview #coffee-serp>.home-indicator{display:none}
+
+/* One translucent navigation material, continuous behind status and controls.
+   Reuses the existing glass-tabbar material; source header geometry is retained. */
+#coffee-serp{--search-nav-height:80px}
+#coffee-serp:has(.search-header[data-presentation=compact]){--search-nav-height:48px}
+#coffee-serp:has(.search-header[data-presentation=expanded][data-at-top=no]){--search-nav-height:88px}
+#coffee-serp::before{
+ content:'';position:absolute;z-index:11;inset:0 0 auto;
+ height:calc(var(--status-height) + var(--search-nav-height) + 12px);
+ background:var(--glass-fill,rgba(248,248,248,.68));
+ -webkit-backdrop-filter:blur(20px) saturate(1.8);backdrop-filter:blur(20px) saturate(1.8);
+ -webkit-mask-image:linear-gradient(#000 0 calc(100% - 12px),transparent);
+ mask-image:linear-gradient(#000 0 calc(100% - 12px),transparent);pointer-events:none;
+}
+#coffee-serp>.status-bar,#coffee-serp .search-header{background:transparent}
+#coffee-serp #coffee-back:disabled{opacity:1;cursor:default}
+/* Explicit fallback before the shared Figma smoothing observer measures spans. */
+#coffee-serp .market-snippet .snippet-basket-shape{border-radius:13px}

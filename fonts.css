@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'YS Text';
+  src: url('assets/fonts/ys-text-regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: 'YS Text';
+  src: url('assets/fonts/ys-text-medium.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+}
+@font-face {
+  font-family: 'YS Text';
+  src: url('assets/fonts/ys-text-bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+}
+@font-face {
+  /* Figma Text Medium: wght 500, opsz 20, wdth 100. Keep static faces separate. */
+  font-family: 'YS Text Variable';
+  src: url('assets/fonts/ys-text-variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+}
+@font-face {
+  font-family: 'YS Compressed Var';
+  src: url('assets/fonts/ys-compressed-variable.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}

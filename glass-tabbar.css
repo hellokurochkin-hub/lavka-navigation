@@ -1,0 +1,125 @@
+/* Liquid Glass navigation, adapted for the web from Apple HIG and the supplied
+   Market build recording. Product UI stays in its existing content layer. */
+#phone {
+  --glass-tab-height:56px;
+  --navigation-dock-space:calc(48px + var(--home-height));
+  --navigation-checkout-bottom:calc(48.5px + var(--home-height) + 13.5px);
+  --glass-tab-bottom:max(8px,var(--home-height));
+  --glass-dock-space:calc(var(--glass-tab-height) + var(--glass-tab-bottom) + 8px);
+  --glass-fill:rgba(248,248,248,.68);
+  --glass-rim:rgba(255,255,255,.88);
+  --glass-selection:rgba(255,255,255,.72);
+  --glass-background:linear-gradient(160deg,rgba(255,255,255,.26),rgba(255,255,255,0) 45%,rgba(255,255,255,.12)),var(--glass-fill);
+  --glass-shadow:inset 0 0 0 .5px var(--glass-rim),inset 0 -1px 1px rgba(0,0,0,.045),0 2px 7px rgba(0,0,0,.08),0 8px 24px rgba(0,0,0,.10);
+}
+#phone[data-glass-tabbar] .bottom-dock {
+  padding-bottom:var(--navigation-dock-space);
+  background:transparent;
+  border-radius:0;
+  box-shadow:none;
+  overflow:visible;
+  pointer-events:none;
+}
+#phone[data-glass-tabbar] .bottom-dock::before {display:none}
+#phone[data-glass-tabbar] .dock-accessory {
+  position:relative;
+  margin-inline:12px;
+  background:var(--glass-background);
+  border-radius:24px;
+  -webkit-backdrop-filter:blur(20px) saturate(1.8);
+  backdrop-filter:blur(20px) saturate(1.8);
+  box-shadow:var(--glass-shadow);
+  overflow:hidden;
+  pointer-events:auto;
+}
+/* One material layer for the accessory; keep the accessible description. */
+#phone[data-glass-tabbar] .dock-accessory :is(.dm-shell,.dm-badge) {background:transparent}
+#phone[data-glass-tabbar] .dock-accessory .dm-caption {
+  display:block;
+  padding-inline:4px;
+  color:color-mix(in srgb,var(--basic-content-text-primary) 65%,var(--basic-content-text-secondary));
+  font-size:13px;
+  line-height:14px;
+  font-weight:400;
+}
+.cart-open .dock-accessory {display:none}
+/* Default: original Market dock, including its full-width opaque delivery meter. */
+#phone[data-glass-tabbar] {
+  --navigation-dock-space:var(--glass-dock-space);
+  --navigation-checkout-bottom:calc(var(--glass-tab-height) + var(--glass-tab-bottom) + 12px);
+}
+.bottom-dock>.tabbar {pointer-events:auto}
+.bottom-dock>.home-indicator {background:var(--basic-background-bg-primary)}
+#phone[data-glass-tabbar] .bottom-dock>.tabbar,#phone[data-glass-tabbar] .cart-open .bottom-dock>.tabbar {
+  --selected-tab:0;
+  position:absolute;
+  left:12px;
+  right:12px;
+  bottom:var(--glass-tab-bottom);
+  display:flex;
+  height:var(--glass-tab-height);
+  min-height:var(--glass-tab-height);
+  padding:4px;
+  border:0;
+  border-radius:999px;
+  background:var(--glass-background);
+  -webkit-backdrop-filter:blur(20px) saturate(1.8);
+  backdrop-filter:blur(20px) saturate(1.8);
+  box-shadow:var(--glass-shadow);
+  pointer-events:auto;
+}
+#phone[data-glass-tabbar] .tabbar:has([data-page="cart"][aria-current="page"]) {--selected-tab:2}
+#phone[data-glass-tabbar] .tabbar::before {
+  content:'';
+  position:absolute;
+  top:4px;
+  bottom:4px;
+  left:4px;
+  width:calc((100% - 8px)/3);
+  border-radius:999px;
+  background:var(--glass-selection);
+  box-shadow:inset 0 .5px 1px rgba(255,255,255,.95),0 1px 4px rgba(0,0,0,.055);
+  transform:translateX(calc(var(--selected-tab)*100%));
+  transition:transform 300ms cubic-bezier(.22,1,.36,1);
+  pointer-events:none;
+}
+#phone[data-glass-tabbar] .tabbar .tab {
+  position:relative;
+  z-index:1;
+  min-width:0;
+  min-height:48px;
+  height:48px;
+  padding:0;
+  border-radius:999px;
+  background:transparent;
+}
+#phone[data-glass-tabbar] .tabbar .tab img {filter:brightness(.52);transition:transform 180ms ease,color 180ms ease}
+#phone[data-glass-tabbar] .tabbar .tab.active img {filter:brightness(.12)}
+#phone[data-glass-tabbar] .tabbar .tab.is-pressed {opacity:1}
+#phone[data-glass-tabbar] .tabbar .tab.is-pressed img {transform:scale(.92)}
+#phone[data-glass-tabbar] .tabbar .count-badge {border-color:rgba(255,255,255,.94)}
+#phone[data-glass-tabbar] .bottom-dock>.home-indicator {
+  background:linear-gradient(transparent,rgba(255,255,255,.86));
+  pointer-events:none;
+}
+/* Content continues behind the floating navigation; fixed insets do not change
+   when the added-product panel opens, closes, or reverses its animation. */
+.catalog-scroll {padding-bottom:calc(144px + var(--home-height))}
+#cart-page {bottom:0}
+.checkout-button {bottom:var(--navigation-checkout-bottom)}
+.cart-scroll {padding-bottom:calc(160px + var(--home-height))}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  #phone {--glass-fill:rgba(245,245,245,.97)}
+}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more) {
+  #phone {--glass-fill:#f2f2f2;--glass-rim:rgba(0,0,0,.32);--glass-selection:#fff}
+  #phone[data-glass-tabbar] .dock-accessory,#phone[data-glass-tabbar] .bottom-dock>.tabbar {-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (prefers-reduced-motion:reduce) {
+  .tabbar::before,.tabbar .tab img {transition:none}
+  .tabbar .tab.is-pressed img {transform:none}
+}
+
+/* Figma 14376:196593: caption sits 8px below the grey meter, inside the white dock.
+   The compact -8px offset is specific to the floating glass accessory. */
+#phone:not([data-glass-tabbar]) .delivery-meter[data-surface="shop"] .dm-caption{top:0}

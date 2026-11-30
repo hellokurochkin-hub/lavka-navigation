@@ -1,0 +1,46 @@
+/* VRjDSgivBz1jQT7fmhCZ3I / 83:30365 — Content / ui-bottomSheet. */
+.km-price[data-km-price]{height:64px;padding-top:14px;border:0;background:transparent;text-align:left;position:relative;cursor:pointer}
+.km-price[data-km-price]:focus-visible{outline:2px solid #191817;outline-offset:-3px;border-radius:16px}
+.price-details-overlay{position:absolute;inset:0;z-index:40;isolation:isolate;font:400 13px/14px 'YS Text',sans-serif;color:#191817;font-synthesis:none}
+.price-details-overlay *{box-sizing:border-box;font-feature-settings:'lnum' 1,'pnum' 1}
+.price-details-backdrop{position:absolute;inset:0;background:rgba(33,32,31,.54)}
+.price-details-sheet{position:absolute;bottom:0;left:0;right:0;display:flex;flex-direction:column;max-height:calc(100% - 60px);overflow:hidden;border-radius:24px 24px 0 0;background:#fff}
+.price-details-header{position:relative;flex:none;height:51px}
+.price-details-grab{position:absolute;inset:0 0 auto;height:24px;touch-action:none;cursor:grab}
+.price-details-grab span{display:block;position:absolute;top:6px;left:calc(50% - 17px);width:34px;height:4px;border-radius:4px;background:#dedbd7}
+.price-details-header h2{position:absolute;top:24px;left:20px;right:52px;margin:0;font:700 24px/27px 'YS Text';letter-spacing:-.3px}
+.price-details-close{position:absolute;right:14px;top:14px;width:32px;height:32px;display:grid;place-items:center;padding:0;border:0;border-radius:26px;background:rgba(33,32,31,.07);cursor:pointer}
+.price-details-close img{display:block;flex:none}
+.price-details-body{padding:16px 16px 0;min-height:0;overflow:auto;overscroll-behavior:contain}
+.price-details-summary{padding:12px 16px;display:flex;flex-direction:column;gap:8px;background:#f5f3f1;border-radius:24px}
+.price-details-summary h3{margin:0;padding:4px 0;font:500 16px/18px 'YS Text';letter-spacing:-.04px}
+.price-details-options{display:flex;gap:6px;align-items:center}
+.price-details-option{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:10px 16px 10px 0;min-width:0}
+.price-details-pay{color:#006933}
+.price-details-regular{color:rgba(29,25,19,.51)}
+.price-detail-value{display:inline-flex;align-items:baseline;gap:3px;white-space:nowrap}
+.price-details-amount{height:26px}
+.price-details-amount b{font:700 24px/26px 'YS Text';letter-spacing:-.3px}
+.price-details-amount small{font:700 20px/22px 'YS Text';letter-spacing:-.2px}
+.price-details-pay-label{display:flex;align-items:center;white-space:nowrap;font:400 11px/12px 'YS Text';height:17px}
+.price-details-pay-label>span:first-child{display:flex;gap:4px;align-items:center;padding-bottom:1px;color:#266e38}
+.price-details-pay-label img{display:block;flex:none}
+.price-details-pay-label>span:first-child>span{display:flex;align-items:flex-end;height:14px}
+.price-details-open-label,.price-details-without{font:400 11px/12px 'YS Text';color:rgba(29,25,19,.51)}
+.price-details-lines{margin:0;display:flex;flex-direction:column;gap:1px;padding-bottom:6px}
+.price-details-lines>div{display:flex;align-items:flex-start;justify-content:space-between;min-height:18px;gap:12px}
+.price-details-lines dt{font:400 13px/18px 'YS Text'}
+.price-details-lines>div:first-child dt{line-height:14px}
+.price-details-lines dt small{font:400 11px/16px 'YS Text'}
+.price-details-lines dd{display:flex;align-items:baseline;margin:0}
+.price-details-lines .price-detail-value{gap:1px}
+.price-details-lines b{font:700 13px/18px 'YS Text'}
+.price-details-lines small{font:700 11px/16px 'YS Text'}
+.price-details-minus{font:400 13px/14px 'YS Text';margin-right:-1px}
+.price-detail-strike b{text-decoration:line-through}
+.price-details-actions{flex:none;display:flex;padding:8px 16px;height:72px}
+.price-details-actions>.km-buy{width:100%;height:56px;background:#fce000;border-radius:16px;font:500 16px/18px 'YS Text';letter-spacing:-.04px;border:0}
+.price-details-actions>.km-counter{width:100%;height:56px}
+.price-details-actions .km-counter button{height:52px;width:52px}
+.price-details-sheet button:focus-visible{outline:2px solid #191817;outline-offset:2px}
+.phone-preview .price-details-sheet{max-height:calc(100% - max(12px,env(safe-area-inset-top,0px)))}

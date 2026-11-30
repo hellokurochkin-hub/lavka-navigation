@@ -1,0 +1,45 @@
+/* Figma jWFyXDasOq6sDIRj1gDzor / 2581:41122, toolbar 2581:41131.
+   Dedicated input page with current query, Back, clear and Share. */
+#phone .fabrika-app[data-searching=true] .fb-toolbar{display:flex;position:relative;height:48px;padding:0 16px 8px 8px;gap:6px;visibility:visible;opacity:1;transform:none;transition:none}
+#phone .fabrika-app[data-searching=true] .fb-search{height:40px;padding:0 0 0 16px;gap:0;border-radius:20px;background:var(--basic-control-secondary,rgba(68,45,13,.08));border:0;box-shadow:none}
+#phone .fabrika-app[data-searching=true] .fb-search input{height:40px;font:400 16px/18px 'YS Text';letter-spacing:-.04px;color:#191817;font-feature-settings:"lnum" 1,"pnum" 1}
+#phone .fabrika-app[data-searching=true] .fb-search-clear{display:grid;place-items:center;flex:none;width:40px;height:40px;padding:0;opacity:1}
+#phone .fabrika-app[data-searching=true] .fb-search-clear[hidden]{display:none}
+#phone .fabrika-app[data-searching=true] .fb-search-clear img{width:20px;height:20px}
+#phone .fabrika-app[data-searching=true] .fb-toolbar>.fb-toolbar-button{display:grid;place-items:center;flex:none;width:40px;height:40px;padding:0;background:transparent;box-shadow:none;border:0}
+#phone .fabrika-app[data-searching=true] .fb-toolbar .fb-share-icon{display:block;filter:none;width:20px;height:20px}
+#phone .fabrika-app[data-searching=true] .fb-toolbar .fb-share-cross{display:none}
+#phone .fabrika-app[data-searching=true] .fb-chrome{height:calc(var(--fb-top) + 48px)}
+#phone .fabrika-app[data-searching=true] .fb-suggest{top:calc(var(--fb-top) + 48px)}
+.fabrika-app .fb-suggest{padding:0 0 350px;scrollbar-width:none;color:#191817;font-feature-settings:"lnum" 1,"pnum" 1}
+.fb-suggest .fb-suggest-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 8px;margin:0}
+.fb-suggest .fb-suggest-chips:empty{display:none}
+.fb-suggest .fb-suggest-chips button{height:40px;padding:0 16px;border-radius:13px;background:var(--basic-control-secondary,rgba(68,45,13,.08));font:500 13px/14px 'YS Text';letter-spacing:0}
+.fb-suggest-results{padding:0 16px}
+.fb-suggest .fb-suggest-results button{height:49px;padding:0 2px;min-height:49px;font:400 16px/18px 'YS Text';letter-spacing:-.04px;border-bottom-color:rgba(68,45,13,.08)}
+.fb-suggest-results strong{font-weight:700}
+/* The same desktop keyboard presentation as the reference. Touch uses the OS. */
+.fb-keyboard-accessory{display:none}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .prototype-keyboard{height:336px;padding:53px 3px 21px;background:#d1d6dd;border-radius:0}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .fb-keyboard-accessory{position:absolute;top:3px;left:0;right:0;height:45px;display:flex;align-items:center}
+.fb-keyboard-accessory>span{flex:1;padding:0 16px;text-align:center;font:400 17px/26px -apple-system,BlinkMacSystemFont,Arial;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row{gap:5px;margin-bottom:12px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-key{font-size:25px;border-radius:5px;height:42px;line-height:42px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row--2{padding:0 17px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row--3 .keyboard-key--utility{flex:none;width:44px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row--3 .keyboard-key--utility:first-child{margin-right:10px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row--3 .keyboard-key--utility:last-child{margin-left:10px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row--bottom{margin-bottom:0;gap:6px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-row--bottom .keyboard-key--utility{flex:0 0 92px;font-size:16px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-key--space{flex:1;font-size:16px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-key--enter{flex:0 0 92px;font-size:16px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-footer{height:58px;padding:12px 14px 0;align-items:flex-start}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-key--language{width:50px;font-size:11px}
+#phone:has(.fabrika-app:not([hidden])[data-searching=true]) .keyboard-key--dismiss{font-size:28px}
+
+/* The listing remains mounted behind the input page, preserving its position. */
+#phone .fabrika-app[data-searching=true] .fb-scroll{visibility:hidden}
+#phone .fabrika-app[data-searching=true] .fb-reverse-filters,
+#phone .fabrika-app[data-searching=true] .fb-favorites-heading{display:none}
+#phone .fabrika-app[data-searching=true] .fb-toolbar>.fb-toolbar-button>img{width:20px;height:20px;transform:none;filter:none}
+#phone .fabrika-app[data-searching=true] .fb-search>img{display:none}

@@ -1,0 +1,167 @@
+// Captured Market facts, plus the existing prototype Monarch. Nutrition is demo data.
+export const COFFEE_PRODUCTS = Object.freeze([
+  {
+    "id": "coffee",
+    "sourceId": "prototype-coffee",
+    "title": "Кофе Monarch Original лимитированный, стеклянная банка, 95 г",
+    "name": "Кофе Monarch Original лимитированный, стеклянная банка, 95 г",
+    "price": 209,
+    "image": "assets/km/bae24.png",
+    "isLavka": true,
+    "stock": 99,
+    "sourceUrl": "#product/coffee",
+    "rating": 5.0,
+    "ratingCount": 60,
+    "reviewCount": 45,
+    "bought": "4.2K",
+    "delivery": "15–30 мин, курьер",
+    "provenance": "existing prototype; demo price and rating"
+  },
+  {
+    "id": "search-4850362166",
+    "sourceId": "4850362166",
+    "title": "Кофе растворимый Carte Noire Элегант сублимированный, 95 г",
+    "name": "Кофе растворимый Carte Noire Элегант сублимированный, 95 г",
+    "price": 515,
+    "image": "search/assets/products/4850362166.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/11047949/2a0000019a2ffa1786a28adcbe8dd654b83d/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kofe-rastvorimyy-carte-noir-elegant-sublimirovannyy-steklyannaya-banka-95-g/4850362166",
+    "isLavka": false,
+    "stock": 99,
+    "rating": 4.9,
+    "ratingCount": "16.5K",
+    "bought": "220.4K",
+    "delivery": "Завтра, ПВЗ по клику",
+    "nutrition": null
+  },
+  {
+    "id": "search-103579538135",
+    "sourceId": "103579538135",
+    "title": "Кофе растворимый Monarch Ориджинал сублимированный, 270 грамм",
+    "name": "Кофе растворимый Monarch Ориджинал сублимированный, 270 грамм",
+    "price": 839,
+    "image": "search/assets/products/103579538135.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/16509289/picd77400bcd64f74e0e47fcd5ca0f7d553/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kofe-rastvorimyy-monarch-original-sublimirovannyy-steklyannaya-banka-270-g/103579538135",
+    "isLavka": false,
+    "stock": 99,
+    "rating": 4.9,
+    "ratingCount": "70.5K",
+    "bought": "748.2K",
+    "delivery": "Завтра, ПВЗ по клику",
+    "nutrition": null
+  },
+  {
+    "id": "search-4449345957",
+    "sourceId": "4449345957",
+    "title": "Кофе Из Лавки Капучино L, горячий, в стакане, 500 мл, кол-во 1 шт",
+    "name": "Кофе Из Лавки Капучино L, горячий, в стакане, 500 мл, кол-во 1 шт",
+    "price": 194,
+    "image": "search/assets/products/4449345957.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/14117740/2a0000019afd489b124d5637dddb1590e340/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kapuchino-l/4449345957",
+    "isLavka": true,
+    "stock": 99,
+    "rating": 4.6,
+    "ratingCount": "36",
+    "reviewCount": 27,
+    "bought": "1.2K",
+    "delivery": "10–20 мин, курьер",
+    "nutrition": {
+      "per100": [
+        50,
+        2.1,
+        2.6,
+        4.5
+      ],
+      "perPortion": [
+        250,
+        10.5,
+        13,
+        22.5
+      ]
+    }
+  },
+  {
+    "id": "search-4430537336",
+    "sourceId": "4430537336",
+    "title": "Кофе растворимый Нескафе Классик, с добавлением молотой арабики, 500 г",
+    "name": "Кофе растворимый Нескафе Классик, с добавлением молотой арабики, 500 г",
+    "price": 849,
+    "image": "search/assets/products/4430537336.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/22055799/pic4960a7d9d140c185ed44590d00dec40b/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kofe-rastvorimyy-nescafe-classic-s-dobavleniyem-molotoy-arabiki-paket/4430537336",
+    "isLavka": false,
+    "stock": 99,
+    "rating": 4.9,
+    "ratingCount": "55.7K",
+    "bought": "618.3K",
+    "delivery": "Завтра, ПВЗ по клику",
+    "nutrition": null
+  },
+  {
+    "id": "search-103809383912",
+    "sourceId": "103809383912",
+    "title": "Кофейный напиток MacCoffee \"The Original\", порционный, 200 г",
+    "name": "Кофейный напиток MacCoffee \"The Original\", порционный, 200 г",
+    "price": 195,
+    "image": "search/assets/products/103809383912.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/12022975/2a000001902b8a883b7e1c80014cead30300/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kofeynyy-napitok-3v1-maccoffee-the-original-portsionnyy/103809383912",
+    "isLavka": true,
+    "stock": 99,
+    "rating": 5.0,
+    "ratingCount": "180",
+    "reviewCount": 135,
+    "bought": "7.3K",
+    "delivery": "10–20 мин, курьер",
+    "nutrition": {
+      "per100": [
+        420,
+        3.5,
+        10,
+        79
+      ],
+      "perPortion": [
+        84,
+        0.7,
+        2,
+        15.8
+      ]
+    }
+  },
+  {
+    "id": "search-103579538215",
+    "sourceId": "103579538215",
+    "title": "Кофе растворимый Jardin Colombia Medellin, арабика, пакет, 150 г",
+    "name": "Кофе растворимый Jardin Colombia Medellin, арабика, пакет, 150 г",
+    "price": 459,
+    "image": "search/assets/products/103579538215.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/15707826/2a0000019c676795ee8c90f12543d5e3220f/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kofe-rastvorimyy-jardin-colombia-medellin-paket-150-g/103579538215",
+    "isLavka": false,
+    "stock": 99,
+    "rating": 4.8,
+    "ratingCount": "28.6K",
+    "bought": "202.2K",
+    "delivery": "Завтра, ПВЗ по клику",
+    "nutrition": null
+  },
+  {
+    "id": "search-4850377497",
+    "sourceId": "4850377497",
+    "title": "Кофе растворимый Нескафе Голд, 95 г",
+    "name": "Кофе растворимый Нескафе Голд, 95 г",
+    "price": 337,
+    "image": "search/assets/products/4850377497.jpg",
+    "imageSource": "https://avatars.mds.yandex.net/get-mpic/21052054/pic811c8ababb09ee9ed26baa6a37844911/orig",
+    "sourceUrl": "https://market.yandex.ru/card/kofe-rastvorimyy-nescafe-gold-sublimirovannyy-s-dobavleniyem-molotogo-steklyannaya-banka-95-g/4850377497",
+    "isLavka": false,
+    "stock": 99,
+    "rating": 4.9,
+    "ratingCount": "55.7K",
+    "bought": "618.3K",
+    "delivery": "Завтра, ПВЗ по клику",
+    "nutrition": null
+  }
+]);

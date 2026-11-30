@@ -1,0 +1,36 @@
+/* Components 2.0 / Search 9781:51044: toolbar44 + verticals36 + divider3 + chips48. */
+.search-header,.filter-chips{--search-font-family:'YS Text',Arial,sans-serif;--search-text-primary:#191817;--search-font-regular:400;--search-font-medium:500;--search-body-size:13px;--search-body-line:14px;--search-body-tracking:0px;--search-lead-size:16px;--search-lead-line:18px;--search-lead-tracking:-.04px;font-family:var(--search-font-family);color:var(--search-text-primary);font-synthesis:none;font-feature-settings:'lnum' 1,'pnum' 1}
+.serp-scroll{padding-top:var(--status-height)}
+.serp-header-space{height:80px}
+#serp>.status-bar{background:#fff}
+.search-header{position:absolute;z-index:13;top:var(--status-height);left:0;right:0;height:80px;background:#fff;pointer-events:none}
+.search-header[data-presentation=compact]{height:48px;background:transparent}
+.search-header[data-presentation=expanded][data-at-top=no]{height:88px}
+.search-header .search-toolbar{position:relative;top:0;height:44px;padding:0 8px 4px;gap:6px;pointer-events:auto;background:transparent}
+.search-header .round-button{background:transparent}
+.search-header .search-field{height:40px;min-width:0;width:0;padding:0 12px;gap:8px;background:rgba(68,45,13,.08)}
+.search-header .search-field input{font-size:var(--search-lead-size);line-height:var(--search-lead-line);letter-spacing:var(--search-lead-tracking);font-weight:var(--search-font-regular)}
+.search-header .search-toolbar[data-scroll=yes]{height:48px;padding:0 16px 8px}
+.search-header .search-toolbar[data-scroll=yes] .round-button{background:#fff}
+.search-header .search-toolbar[data-scroll=yes] .search-field{width:var(--query-width,155px);height:32px;padding:0 8px;gap:4px;background:#fff}
+.search-header .search-toolbar[data-scroll=yes][data-long=yes] .search-field{width:calc(100% - 112px)}
+.search-header .search-toolbar[data-scroll=yes] input{font-size:var(--search-body-size);line-height:var(--search-body-line);letter-spacing:var(--search-body-tracking)}
+.search-verticals{height:36px;display:flex;align-items:flex-start;padding:4px 6px 0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;pointer-events:auto}
+.search-verticals button{position:relative;flex:none;display:flex;align-items:flex-start;padding:7px 10px 11px;font-size:var(--search-body-size);line-height:var(--search-body-line);font-weight:var(--search-font-regular);letter-spacing:var(--search-body-tracking);white-space:nowrap;height:32px}
+.search-verticals button[aria-current=page]{font-weight:var(--search-font-medium)}
+.search-verticals button span{display:block}
+.search-verticals button[aria-current=page]:after{content:'';position:absolute;left:12px;right:12px;bottom:0;height:3px;border-radius:2px 2px 0 0;background:var(--search-text-primary)}
+.search-header[data-presentation=compact] .search-verticals{visibility:hidden;pointer-events:none}
+.search-divider{position:relative;height:3px;pointer-events:none;isolation:isolate}
+.search-divider img{position:absolute;left:50%;top:-32px;transform:translateX(-50%);width:393px;height:67px;max-width:none}
+.filter-chips{position:relative;height:48px;padding:14px 16px 6px;display:flex;align-items:center;gap:4px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+.filter-chips button{flex:none;height:28px;min-width:56px;display:flex;align-items:center;justify-content:center;padding:0 14px;border:1px solid rgba(49,34,12,.16);border-radius:14px;background:transparent;font-size:var(--search-body-size);line-height:var(--search-body-line);font-weight:var(--search-font-regular);letter-spacing:var(--search-body-tracking);white-space:nowrap}
+.filter-chips .filter-icon{min-width:40px;width:40px;padding:0}
+.filter-chips button[aria-pressed=true]{background:#191817;color:white}
+.filter-chips button[aria-pressed=true] img{filter:brightness(0) invert(1)}
+.sort-icon{position:relative;display:block;width:16px;height:16px;overflow:hidden}
+.sort-icon img{position:absolute;width:7.5px;height:12.0607px}
+.sort-icon img:first-child{left:1.25px;top:1.9393px}
+.sort-icon img:last-child{left:7.25px;top:2px;transform:rotate(180deg)}
+.filter-glyph{position:relative;width:16px;height:16px}
+.filter-glyph img{display:block;width:16px;height:16px}

@@ -1,0 +1,366 @@
+{
+  "capturedOn": "2026-10-02",
+  "kind": "saved-market-snapshot",
+  "products": [
+    {
+      "id": "5360592084",
+      "title": "Смартфон HONOR 600 Lite, 8+256ГБ, Вельветовый серый",
+      "price": 32000,
+      "pay": "Пэй",
+      "category": "Электроника",
+      "image": "assets/home-products/5360592084.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/smartfon-honor-600-lite-8256gb-5109cejr-velvetovyy-seryy--model-lna-nx1/5360592084"
+    },
+    {
+      "id": "5854288737",
+      "title": "Книжная полка Прато, металл, настольная, угловая, решетчатая, 4 уровня",
+      "price": 1420,
+      "pay": "Пэй",
+      "category": "Мебель",
+      "image": "assets/home-products/5854288737.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/knizhnaya-polka-prato-metall-nastolnaya-uglovaya-reshetchataya-4-urovnya/5854288737"
+    },
+    {
+      "id": "103566356116",
+      "title": "Фен-стайлер с ионизацией Tuvio HBI1412, 7 насадок, сумка для хранения, тёмный металлик",
+      "price": 7910,
+      "pay": "Пэй",
+      "category": "Красота",
+      "image": "assets/home-products/103566356116.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/fen-shchetka-s-ionizatsiyey-tuvio-hbi1412-7-nasadok-sumka-dlya-khraneniya-temnyy-metallik/103566356116"
+    },
+    {
+      "id": "5109726841",
+      "title": "Юбка Cardi",
+      "price": 1471,
+      "pay": "Пэй",
+      "category": "Одежда",
+      "image": "assets/home-products/5109726841.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/yubka-vyazanaya-na-rezinke-lapsha-midi-teplaya-na-osen-zimu-po-figure/5109726841"
+    },
+    {
+      "id": "103830995641",
+      "title": "Электрический чайник с Алисой и с панелью с выбором температуры Tuvio Semble, 1.7л, TKP1717S",
+      "price": 6316,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/103830995641.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/elektrochaynik-s-dvoynymi-stenkami-kolboy-iz-nerzhaveyushchey-stali-vyborom-temperatury-tuvio-tkp1717s-zelenyy/103830995641"
+    },
+    {
+      "id": "103663806536",
+      "title": "Сумка шоппер",
+      "price": 1053,
+      "pay": "Пэй",
+      "category": "Аксессуары",
+      "image": "assets/home-products/103663806536.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/sumka-shopper-tout/103663806536"
+    },
+    {
+      "id": "103783268921",
+      "title": "Малина в белом и молочном шоколаде Frambini, замороженная, 130г.",
+      "price": 370,
+      "pay": "Пэй",
+      "category": "Продукты",
+      "image": "assets/home-products/103783268921.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/malina-v-belom-i-molochnom-shokolade-frambini-zamorozhennaya-130g/103783268921"
+    },
+    {
+      "id": "5607168275",
+      "title": "Подушка c двойным микрогелевым волокном Pragma Tvilus, 50х70 см",
+      "price": 118261,
+      "pay": "Пэй",
+      "category": "Дом",
+      "image": "assets/home-products/5607168275.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/podushka-c-dvoynym-mikrogelevym-voloknom-pragma-tvilus-50kh70-sm/5607168275"
+    },
+    {
+      "id": "4321717288",
+      "title": "Клавиатура проводная Дарк Проджект KD87A+Numpad DP-KD-87A-000101-GMS",
+      "price": 22594,
+      "pay": "Пэй",
+      "category": "Электроника",
+      "image": "assets/home-products/4321717288.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/klaviatura-provodnaya-dark-prodzhekt-kd87anumpad-dp-kd-87a-000101-gms/4321717288"
+    },
+    {
+      "id": "4698543522",
+      "title": "Столик трансформер детский Solmax 6 в 1, письменный, бежевый, для детей от 18 месяцев",
+      "price": 6809,
+      "pay": "Пэй",
+      "category": "Детские товары",
+      "image": "assets/home-products/4698543522.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/stol-transformer-detskiy-stolik-komplekt-dlya-detskoy-komnaty-solmax-stol-i-stul-transformer-bezhevyy-ot-3-mes-6-let/4698543522"
+    },
+    {
+      "id": "103525531126",
+      "title": "Сапоги Salamander",
+      "price": 9258,
+      "pay": "Пэй",
+      "category": "Обувь",
+      "image": "assets/home-products/103525531126.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/sapogi-demisezonnyye-vysokiye-naturalnaya-kozha-salamander-261-4450a-2113/103525531126"
+    },
+    {
+      "id": "4834537765",
+      "title": "Сушилка для овощей и фруктов Tuvio, 10 уровней, 800 Вт, TFD04",
+      "price": 16084,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/4834537765.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/sushilka-metallicheskaya-dlya-ovoshchey-fruktov-i-gribov-s-poddonami-dlya-pastily-i-setkami-dlya-trav-tuvio-tfd04-chernaya/4834537765"
+    },
+    {
+      "id": "6122036718",
+      "title": "Керамический стакан для кофе в подарок девушке, ручная работа, объем 460 мл",
+      "price": 1394,
+      "pay": "Пэй",
+      "category": "Посуда",
+      "image": "assets/home-products/6122036718.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/keramicheskiy-stakan-dlya-kofe-v-podarok-devushke/6122036718"
+    },
+    {
+      "id": "103767360790",
+      "title": "Флорариум стеклянный / экосистема HEIS / Фиттония Тигр S с живым растением и мхом / готовый подарок",
+      "price": 4995,
+      "pay": "Пэй",
+      "category": "Дом",
+      "image": "assets/home-products/103767360790.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/fittoniya-tigr-s/103767360790"
+    },
+    {
+      "id": "102018037772",
+      "title": "Наручные часы Forsining",
+      "price": 7032,
+      "pay": "Пэй",
+      "category": "Аксессуары",
+      "image": "assets/home-products/102018037772.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/izyskannyye-muzhskiye-naruchnyye-mekhanicheskiye-chasy-skeletony-s-avtopodzavodom/102018037772"
+    },
+    {
+      "id": "103566348758",
+      "title": "Беспроводные наушники COMMO Immersive с активным шумоподавлением ANC, молочные",
+      "price": 5990,
+      "pay": "Пэй",
+      "category": "Электроника",
+      "image": "assets/home-products/103566348758.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/besprovodnyye-naushniki-commo-immersive-s-aktivnym-shumopodavleniyem-anc-molochnyye/103566348758"
+    },
+    {
+      "id": "6018292577",
+      "title": "Парка",
+      "price": 2602,
+      "pay": "Пэй",
+      "category": "Одежда",
+      "image": "assets/home-products/6018292577.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/parka/6018292577"
+    },
+    {
+      "id": "4682654365",
+      "title": "Набор вешалок-плечиков Pragma Stova нескользящие 10 шт, терракотовый красный",
+      "price": 826,
+      "pay": "Пэй",
+      "category": "Хранение",
+      "image": "assets/home-products/4682654365.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/veshalki-dlya-odezhdy-metallicheskiye-nabor-10-sht-krasnyy/4682654365"
+    },
+    {
+      "id": "103831001985",
+      "title": "Соковыжималка шнековая 450Вт Tuvio Semble TJ09PM, цвет: серо-голубой",
+      "price": 5184,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/103831001985.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/shnekovaya-sokovyzhimalka-s-bessetochnym-filtrom-tuvio-tj09pm-golubaya/103831001985"
+    },
+    {
+      "id": "5851370622",
+      "title": "Украшение для причёски MyPads",
+      "price": 1354,
+      "pay": "Пэй",
+      "category": "Аксессуары",
+      "image": "assets/home-products/5851370622.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/obodok-s-tsepochkami-na-golovu-mypads-n622340-tsepochka-setka-ukrasheniye-dlya-volos-s-izyashchnymi-podveskami-pod-zhemchug-na-svadbu-na-vecherinku-na-svida/5851370622"
+    },
+    {
+      "id": "4710056406",
+      "title": "Термобутылка Pragma Mikbu из нержавеющей стали, облачный кремовый, 350 мл",
+      "price": 1488,
+      "pay": "Пэй",
+      "category": "Посуда",
+      "image": "assets/home-products/4710056406.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/termobutylka-pragma-mikbu-oblachnyy-kremovyy350-ml/4710056406"
+    },
+    {
+      "id": "101862672565",
+      "title": "Сосна Гималайская Манали, Семена, 10 шт, семена хвойных растений",
+      "price": 115,
+      "pay": "Пэй",
+      "category": "Сад",
+      "image": "assets/home-products/101862672565.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/sosna-gimalayskaya-manali-semena-10-sht/101862672565"
+    },
+    {
+      "id": "103709061609",
+      "title": "Тепловентилятор GoldStar GFH/CW-7420W, настенный, площадь обогрева до 25 м², пульт ДУ, таймер",
+      "price": 2825,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/103709061609.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/teploventilyator-goldstar-gfhcw-7420w/103709061609"
+    },
+    {
+      "id": "4715119534",
+      "title": "Пижама",
+      "price": 1334,
+      "pay": "Пэй",
+      "category": "Одежда",
+      "image": "assets/home-products/4715119534.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/pizhama-mozuleva/4715119534"
+    },
+    {
+      "id": "103585934354",
+      "title": "Быстрое зарядное устройство COMMO Core 140, 2xUSB-C + 1xUSB-A, 140 Вт, серо-зелёный",
+      "price": 4090,
+      "pay": "Пэй",
+      "category": "Электроника",
+      "image": "assets/home-products/103585934354.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/bystroye-zaryadnoye-ustroystvo-commo-core-140-2xusb-c--1xusb-a-140-vt-sero-zelenyy/103585934354"
+    },
+    {
+      "id": "6021771807",
+      "title": "Полка для цветов на подоконник Белая 4 полки",
+      "price": 2215,
+      "pay": "Пэй",
+      "category": "Мебель",
+      "image": "assets/home-products/6021771807.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/polka-dlya-tsvetov-na-podokonnik-belaya-4-polki/6021771807"
+    },
+    {
+      "id": "102151539994",
+      "title": "Тапочки МЕХИЛЁН",
+      "price": 578,
+      "pay": "Пэй",
+      "category": "Обувь",
+      "image": "assets/home-products/102151539994.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/obuv-domashnyaya-tapochki-mekhovyye-zelenyy-44-45/102151539994"
+    },
+    {
+      "id": "103566354748",
+      "title": "Мультиварка 5л с управлением со смартфона, 20 автоматическими программами и 3D-нагревом Tuvio TMC04D5S, серая",
+      "price": 6757,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/103566354748.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/tmc04d5s--1/103566354748"
+    },
+    {
+      "id": "5070468859",
+      "title": "Кошелек MUMI",
+      "price": 3916,
+      "pay": "Пэй",
+      "category": "Аксессуары",
+      "image": "assets/home-products/5070468859.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/koshelek-mumi-dandi-korichnevyy-krokodil-291-14-naturalnaya-kozha/5070468859"
+    },
+    {
+      "id": "4710061697",
+      "title": "Набор стеклянных чайных ложек Pragma Lamsu 4 шт, розовый/зеленый/голубой",
+      "price": 973,
+      "pay": "Пэй",
+      "category": "Посуда",
+      "image": "assets/home-products/4710061697.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/steklyannyye-chaynyye-lozhki-pragma-4-sht-tsvetnyye-rozovyy-zelenyy-goluboy/4710061697"
+    },
+    {
+      "id": "103489744515",
+      "title": "Самоклеящиеся настенные крючки для крепления картинных рам и розеток, не требуют сверления/Набор крючков, 10 пар",
+      "price": 229,
+      "pay": "Пэй",
+      "category": "Хранение",
+      "image": "assets/home-products/103489744515.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/samokleyashchiyesya-nastennyye-kryuchki-dlya-krepleniya-kartinnykh-ram-i-rozetok-ne-trebuyut-sverleniyanabor-kryuchkov-10-par/103489744515"
+    },
+    {
+      "id": "6114570518",
+      "title": "Беспружинный матрас Pragma Elmo 200 × 160 см, жёсткий, двусторонний, 13 см",
+      "price": 16990,
+      "pay": "Пэй",
+      "category": "Мебель",
+      "image": "assets/home-products/6114570518.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/matras-200160-pragma-elmo-elmo/6114570518"
+    },
+    {
+      "id": "4336462747",
+      "title": "Телефонная трубка Retro для мобильного телефона черная AUX mini jack 3.5 mm",
+      "price": 702,
+      "pay": "Пэй",
+      "category": "Электроника",
+      "image": "assets/home-products/4336462747.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/telefonnaya-trubka-retro-dlya-mobilnogo-telefona-chernaya/4336462747"
+    },
+    {
+      "id": "4514702933",
+      "title": "Гладильная доска настольная складная Pragma Sompek 92х33х13 см, мягкий серый",
+      "price": 3356,
+      "pay": "Пэй",
+      "category": "Посуда",
+      "image": "assets/home-products/4514702933.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/gladilnaya-doska-nastolnaya-skladnaya-pragma-s-podstavkoy-pod-utyug-seraya/4514702933"
+    },
+    {
+      "id": "103264676801",
+      "title": "Комплект штор с рисунком 150х230 см 2 шт в гостиную",
+      "price": 4313,
+      "pay": "Пэй",
+      "category": "Дом",
+      "image": "assets/home-products/103264676801.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/komplekty-shtor-comfy-way--shtory-v-komnatu-150kh230-sm--saula---230-sm/103264676801"
+    },
+    {
+      "id": "6098564988",
+      "title": "Жилет",
+      "price": 1771,
+      "pay": "Пэй",
+      "category": "Одежда",
+      "image": "assets/home-products/6098564988.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/zhilet-uteplennyy-zhilet-pukhovik/6098564988"
+    },
+    {
+      "id": "103627491453",
+      "title": "Овощерезка с насадкой для кубиков, соломки, тёркой, шинковкой Tuvio TFP01, белая",
+      "price": 7480,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/103627491453.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/tfp01/103627491453"
+    },
+    {
+      "id": "103673140281",
+      "title": "Формы из углеродистой стали для выпечки Pragma Rangl, набор из 3 колец со съемным дном, чёрная",
+      "price": 1439,
+      "pay": "Пэй",
+      "category": "Посуда",
+      "image": "assets/home-products/103673140281.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/nabor-iz-3-razyemnykh-kolets-dlya-vypechki-pragma-rangl/103673140281"
+    },
+    {
+      "id": "103247109759",
+      "title": "Колпак Зелёная Сова для мужчин и женщин",
+      "price": 815,
+      "pay": "Пэй",
+      "category": "Баня",
+      "image": "assets/home-products/103247109759.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/kolpak-dlya-sna-s-maskoy-seryy-58-60/103247109759"
+    },
+    {
+      "id": "103566348834",
+      "title": "Микроволновая печь 20 л с регулировкой мощности и таймером Tuvio MW02WB, белая",
+      "price": 4837,
+      "pay": "Пэй",
+      "category": "Бытовая техника",
+      "image": "assets/home-products/103566348834.jpg",
+      "sourceUrl": "https://market.yandex.ru/card/mw02wb--1/103566348834"
+    }
+  ]
+}

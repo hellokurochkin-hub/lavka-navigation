@@ -1,0 +1,44 @@
+/* Profile ys-mobile, v0.1.0. Resolved values from the original local export.
+   Source names and verification notes: ../design-sources.json. */
+:root {
+  --font-family-ys-text: 'YS Text', Arial, sans-serif;
+  --font-family-ys-compressed-var: 'YS Compressed Var', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-size-text: 13px;
+  --line-height-text: 14px;
+  --letter-spacing-ys-text-text: 0px;
+  --font-size-headline-5: 20px;
+  --line-height-headline-5: 22px;
+  --letter-spacing-headline-5: -.2px;
+  --basic-background-bg-primary: #fff;
+  --basic-background-bg-secondary: #f5f3f1;
+  --basic-content-text-primary: #191817;
+  --basic-content-text-secondary: #1d191382;
+  --basic-content-text-invert-primary: #fff;
+  --basic-content-text-success: #12993b;
+  --basic-control-control-primary: #ffdd00;
+  --basic-control-control-secondary: #442d0d14;
+  --basic-border-divider-border-primary: #31220c28;
+  --basic-system-pullindicator: #dedbd7;
+  --shadow-topday-far: 0 -4px 20px #0000000f, 0 -2px 10px #0000000f, 0 0 1px #0000001a;
+
+  /* Presentation scene, independent from the product's theme. */
+  --scene-background: #fff;
+  --scene-dot-color: rgb(255 255 255 / 15%);
+  --scene-dot-radius: 2px;
+  --scene-grid-size: 30px;
+  --scene-padding: 16px;
+  --scene-gap: 16px;
+  --screen-width: 393px;
+  --screen-height: 852px;
+  --screen-radius: 55px;
+  --frame-width: 30px;
+  --frame-inset-y: 30px;
+  --frame-color: transparent;
+  --status-height: 54px;
+  --home-height: 34px;
+  --control-height: 44px;
+  --device-scale: 1;
+}

@@ -1,0 +1,23 @@
+/* Presentation of an iOS-like keyboard on a computer, never an OS keyboard. */
+.prototype-keyboard{position:absolute;z-index:100;bottom:0;left:0;right:0;padding:12px 3px 34px;background:#d1d3d9;color:#000;font-family:-apple-system,BlinkMacSystemFont,'Arial',sans-serif;box-shadow:none;animation:keyboard-appear 220ms cubic-bezier(.2,0,.2,1)}
+.prototype-keyboard[hidden]{display:none!important}
+.keyboard-row{display:flex;justify-content:center;gap:5px;margin-bottom:11px}
+.keyboard-key{height:42px;flex:1;min-width:0;padding:0;border:0;border-radius:6px;background:#fff;color:#000;box-shadow:0 1px 0 #85878b;font-family:inherit;font-size:22px;line-height:42px;font-weight:400;touch-action:manipulation}
+.keyboard-key:active{background:#b5b8bf}
+.keyboard-key:focus-visible{outline:2px solid #007aff;outline-offset:1px}
+.keyboard-row--2{padding:0 5px}
+.keyboard-row--3{gap:5px}
+.keyboard-key--utility{flex:1.4;background:#aeb2bc;font-size:20px}
+.keyboard-key--utility[aria-pressed=true]{background:#fff}
+.keyboard-row--bottom{margin-bottom:0;gap:6px}
+.keyboard-row--bottom .keyboard-key--utility{flex:1.1;font-size:16px}
+.keyboard-key--space{flex:3.3;font-size:16px}
+.keyboard-key--enter{flex:1.5;font-size:16px;background:#007aff;color:#fff}
+.keyboard-footer{display:flex;justify-content:space-between;align-items:center;height:40px;padding:6px 12px 0}
+.keyboard-key--language,.keyboard-key--dismiss{flex:none;width:64px;height:32px;background:none;box-shadow:none;font-size:13px;line-height:32px}
+.keyboard-key--dismiss{width:40px;font-size:26px}
+.keyboard-home-indicator{position:absolute;bottom:8px;left:50%;width:144px;height:5px;margin-left:-72px;background:#000;border-radius:3px}
+.prototype-keyboard-open .app-tabbar,.prototype-keyboard-open .home-indicator{visibility:hidden!important;pointer-events:none!important}
+@keyframes keyboard-appear{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.prototype-keyboard{animation:none}}
+.phone-preview .prototype-keyboard{display:none!important}

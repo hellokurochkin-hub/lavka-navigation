@@ -1,0 +1,33 @@
+/* Adaptation of Filters full page / non selected, Figma2584:80084. */
+.shop-filter-overlay{position:absolute;inset:0;z-index:45;isolation:isolate}
+.shop-filter-sheet[data-nested=true]{top:80px}
+.shop-filter-drag{position:absolute;inset:0 0 auto;height:12px;z-index:2;touch-action:none}
+.shop-filter-header{position:relative;flex:none;height:64px;display:flex;align-items:center;justify-content:center;padding:12px 16px}
+.shop-filter-header h2{margin:0;font:500 16px/18px 'YS Text';letter-spacing:-.04px}
+.shop-filter-close{position:absolute;right:16px;top:12px;border:1px solid #ffffff26;background:#fff;box-shadow:0 3px 6px #0000001a,0 0 1px #0000001a;border-radius:20px;width:40px;height:40px;display:grid;place-items:center;padding:0}
+.shop-filter-close img{display:block}
+.shop-filter-header>[data-filter-reset]{position:absolute;left:16px;top:12px;min-height:40px;background:none;border:0;padding:0;font:400 13px/14px 'YS Text';color:var(--basic-content-text-primary)}
+.shop-filter-form{display:flex;flex-direction:column;flex:1;min-height:0}
+.shop-filter-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:16px;touch-action:pan-y pinch-zoom}
+.shop-filter-block{padding:0 16px 8px}
+.shop-filter-block h3{height:32px;display:flex;align-items:flex-end;padding:0 0 6px;margin:0;font:400 13px/14px 'YS Text'}
+.shop-filter-options{display:flex;flex-wrap:wrap;gap:6px}
+.shop-filter-options button{border:1px solid var(--basic-border-divider-border-primary);border-radius:13px;min-height:40px;padding:4px 12px;background:#fff;color:var(--basic-content-text-primary);font:400 13px/14px 'YS Text'}
+.shop-filter-options button[aria-pressed=true]{border-color:var(--basic-content-text-primary);box-shadow:inset 0 0 0 1px var(--basic-content-text-primary);background:var(--basic-control-control-secondary)}
+.shop-filter-price{display:flex;gap:6px}
+.shop-filter-price input{width:0;flex:1;min-width:0;height:48px;border:0;border-radius:13px;background:var(--basic-control-control-secondary);padding:0 12px;font:400 16px/18px 'YS Text';letter-spacing:-.04px;color:var(--basic-content-text-primary);appearance:textfield}
+.shop-filter-price input::-webkit-inner-spin-button,.shop-filter-price input::-webkit-outer-spin-button{appearance:none;margin:0}
+.shop-filter-price input::placeholder{color:var(--basic-content-text-secondary)}
+.shop-filter-error{margin:8px 0 0;font:400 13px/16px 'YS Text';color:#d52b1e}
+.shop-filter-toggles{padding:8px 16px}
+.shop-filter-toggle{display:flex;gap:6px;align-items:center;justify-content:space-between;min-height:40px;font:400 13px/14px 'YS Text'}
+.shop-filter-toggle button{width:40px;height:24px;border:0;background:none;padding:0;position:relative;flex:none}
+.shop-filter-toggle img{position:absolute;top:-1px;left:-2px;width:42px;height:28px;max-width:none}
+.shop-filter-toggle [aria-checked=true] img{left:0}
+.shop-filter-footer{flex:none;padding:12px 12px max(20px,env(safe-area-inset-bottom,0px));border-radius:24px 24px 0 0;box-shadow:var(--shadow-topday-far);background:#fff}
+.shop-filter-footer button{width:100%;min-height:56px;border:0;border-radius:16px;background:var(--basic-control-control-secondary);color:var(--basic-content-text-primary);font:500 16px/18px 'YS Text';letter-spacing:-.04px;padding:12px 20px}
+.shop-filter-footer button[data-primary=true]{background:var(--basic-control-control-primary)}
+.shop-filter-footer button:disabled{opacity:.5}
+.shop-filter-sheet :is(button,input):focus-visible{outline:2px solid #191817;outline-offset:2px}
+.prototype-keyboard-open .shop-filter-scroll{padding-bottom:330px}
+.fb-filters [data-fb-filter][aria-pressed=true]{border-color:#191817;background:var(--basic-control-control-secondary)}

@@ -1,0 +1,10 @@
+/* Figma ddCsUipWbYIHG6MBl7d7ty / 2914:79647, in frame 2919:79696.
+   Plain text in the external demonstration panel, not a product DS component. */
+.prototype-history{width:160px;max-width:100%;margin-top:28px;max-height:max(96px,calc(100svh - 330px));overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;color:rgba(29,25,19,.3);font:400 11px/12px 'YS Text',sans-serif;letter-spacing:.0275px;font-feature-settings:'lnum' 1,'pnum' 1;text-align:left}
+.prototype-history h2{margin:0;font:inherit;color:inherit;letter-spacing:inherit}
+.prototype-history ul{list-style:disc;margin:0;padding:0 0 0 16.5px}
+.prototype-history li{margin:0;padding:0}
+.prototype-history li+li{margin-top:2px}
+.prototype-version+.prototype-version{margin-top:24px}
+.prototype-version-more{margin:0;font:inherit;color:inherit}
+@media(max-width:700px){.prototype-history{max-height:140px}}

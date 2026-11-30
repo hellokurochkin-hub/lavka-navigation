@@ -1,0 +1,54 @@
+/* Geometry and typography from 4096:56259 / grid-app-k+ / grid_full. */
+.market-snippet.product-card{display:flex;flex-direction:column;align-items:flex-start;padding:6px 6px 12px;height:auto;min-height:371px;border-radius:18px;background:#fff;--price:#266e38}
+.market-snippet .snippet-gallery{width:calc(100% - .5px);flex:none}
+.market-snippet .product-media{height:auto;aspect-ratio:174/232;background:transparent;border-radius:0}
+.market-snippet .product-link{background:#faf8f7;border-radius:13px}
+.market-snippet .favorite{top:8px;right:8px}
+.market-snippet .basket{right:-2px;bottom:-2px;width:44px;height:44px;flex:none;border-radius:13px}
+.market-snippet .pagination{height:16px;gap:5px;padding:4px 8px}
+.market-snippet .product-copy{padding:0 6px;width:100%;flex:none}
+.market-snippet .snippet-offer{padding-bottom:5px;width:100%;overflow:hidden}
+.market-snippet .product-price{height:20px;align-items:flex-end;gap:3.67px}
+.market-snippet .money{flex:none;display:inline-flex;align-items:baseline;gap:2.5px;font-size:20px;line-height:22px;letter-spacing:-.2px;color:#266e38}
+.market-snippet .money .currency{margin:0;font-size:16px;line-height:18px;letter-spacing:-.04px}
+.market-snippet .pay{display:flex;align-items:center;flex:none;white-space:nowrap;height:16px;gap:3.67px;font-size:9px;line-height:10px;letter-spacing:.045px;color:#266e38}
+.market-snippet .snippet-split{display:flex;align-items:center;height:16px;padding:2px 0;font-size:11px;line-height:12px;gap:3.67px}
+.market-snippet .split-value{display:flex;align-items:baseline;gap:1.5px;white-space:nowrap}
+.market-snippet .split-value img{align-self:center;margin-top:1px}
+.market-snippet .split-value strong{font-size:9px;line-height:10px;letter-spacing:.045px;margin-left:.5px}
+.market-snippet .split-label{color:rgba(29,25,19,.51)}
+.market-snippet .snippet-description{padding-bottom:2px;width:100%}
+.market-snippet .product-title{font-size:13px;line-height:15px;height:30px;letter-spacing:0}
+.market-snippet .snippet-meta{width:100%}
+.market-snippet .rating,.market-snippet .delivery{display:flex;align-items:center;gap:0;height:16px;padding:2px 0;margin:0;font-size:11px;line-height:12px;white-space:nowrap;min-width:0}
+.market-snippet .rating>img,.market-snippet .delivery>img{flex:none;width:12px;height:12px;margin-right:2px;margin-left:-1px}
+.market-snippet .rating-count{margin-left:4px}
+.market-snippet .rating-dot{width:7px;text-align:center;flex:none}
+.market-snippet .rating span,.market-snippet .delivery span{color:rgba(29,25,19,.51)}
+.market-snippet .delivery span{overflow:hidden;text-overflow:ellipsis}
+.market-snippet .delivery b{font-weight:700;flex:none}
+.phone-preview .market-snippet.product-card{min-height:371px}
+
+.market-snippet .basket{border:0;padding:2px;background:none;overflow:visible}
+.market-snippet .snippet-basket-shape{position:absolute;inset:0;background:white;pointer-events:none}
+.market-snippet .snippet-basket-fill{position:absolute;inset:2px;background:#fd0;border-radius:11px;pointer-events:none}
+.market-snippet .basket>img{position:relative;z-index:1}
+
+/* Approved Lavka catalog price composition and red basket counter. */
+.market-snippet .money-value{flex:none;font-size:20px;line-height:22px;letter-spacing:-.2px}
+.market-snippet .money .currency{flex:none}
+.market-snippet .pay>img{display:block;flex:none;width:12px;height:12px}
+.market-snippet .pay>span{display:block;flex:none;font-weight:400}
+.basket .count-badge{position:absolute;z-index:2;right:-2px;top:-5px;display:inline-flex;align-items:center;justify-content:center;height:18px;min-width:18px;padding:0 3px;border:2px solid #fff;border-radius:20px;background:#ff5e36;color:#fff;font:500 11px/1 'YS Text',sans-serif;letter-spacing:0;font-variant-numeric:tabular-nums}
+.basket .count-badge[hidden]{display:none}
+
+/* Product source _grid-app/themes=grid_feed: 8002:1315, home instance 8002:20765. */
+.market-snippet.product-card.market-snippet--feed{min-height:319.667px}
+.market-snippet--feed .snippet-gallery{width:100%}
+.market-snippet--feed .snippet-description{padding:0}
+.market-snippet--feed .product-title{height:auto;max-height:30px}
+.market-snippet--feed .snippet-offer{padding:5px 0 0}
+.market-snippet--feed .product-price{height:16px;align-items:center}
+.market-snippet--feed .money,.market-snippet--feed .money-value{font-size:13px;line-height:14px;letter-spacing:0}
+.market-snippet--feed .money{gap:2px}
+.market-snippet--feed .money .currency{font-size:11px;line-height:12px;letter-spacing:0}

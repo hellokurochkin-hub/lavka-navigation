@@ -1,0 +1,31 @@
+/* Figma 6027:14144 + 6027:14145: 353×92, Price S, top-right heart24, bottom-right basket40. */
+.market-list-snippet{--list-text:#fff;--list-secondary:rgba(255,255,255,.7);--list-price:#0bb35c;position:relative;min-height:92px;width:100%;color:var(--list-text);font-family:'YS Text',Arial,sans-serif;font-synthesis:none;font-feature-settings:'lnum' 1,'pnum' 1}
+.list-snippet-background{position:absolute;inset:0;background:rgba(255,255,255,.15);border-radius:13px;pointer-events:none}
+.list-snippet-main{position:relative;display:flex;align-items:flex-start;gap:10px;min-height:92px;padding:6px;color:inherit;text-decoration:none}
+.list-snippet-gallery{position:relative;display:block;flex:none;width:80px;height:80px;overflow:hidden;border-radius:7px;background:#faf8f7}
+.list-snippet-gallery>img{display:block;width:80px;height:80px;object-fit:cover;mix-blend-mode:multiply}
+.list-snippet-gallery:after{content:'';position:absolute;inset:0;border:.5px solid rgba(248,247,245,.15);border-radius:7px;pointer-events:none}
+.list-snippet-copy{display:flex;flex:1;min-width:0;flex-direction:column;align-items:stretch;padding:6px 6px 0}
+.list-snippet-description{display:block;padding:0 24px 2px 0}
+.list-snippet-title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis;max-height:30px;font-size:13px;line-height:15px;font-weight:400;letter-spacing:0}
+.list-snippet-offer{display:block;padding-top:5px}
+.list-snippet-price{display:flex;align-items:flex-end;white-space:nowrap;color:var(--list-price)}
+.list-snippet-value{display:flex;flex:none;align-items:baseline;gap:2px;font-size:16px;line-height:18px;font-weight:700;letter-spacing:-.04px}
+.list-snippet-currency{font-size:13px;line-height:14px;letter-spacing:0}
+.list-snippet-price-space{flex:none;font-size:11px;line-height:12px;font-weight:400;letter-spacing:.11px}
+.list-snippet-pay{display:flex;flex:none;align-items:center;height:16px;font-size:9px;line-height:10px;font-weight:400;letter-spacing:.045px}
+.list-snippet-pay .list-snippet-price-space{letter-spacing:0}
+.list-snippet-pay-icon{display:block;flex:none;width:12px;height:12px;background:currentColor;mask:url('./assets/list-night/pay.svg') center/12px 12px no-repeat}
+.list-snippet-delivery{position:relative;display:flex;align-items:center;min-width:0;height:16px;margin:0;padding:2px 0 2px 14px;font-size:11px;line-height:12px;font-weight:400;letter-spacing:0;white-space:nowrap;color:var(--list-secondary)}
+.list-snippet-delivery>img{position:absolute;left:-1px;top:2px;width:12px;height:12px}
+.list-snippet-delivery>b{flex:none;font-weight:700;color:var(--list-text)}
+.list-snippet-delivery>span{overflow:hidden;text-overflow:ellipsis}
+.list-snippet-favorite{position:absolute;right:6px;top:4px;width:24px;height:24px;padding:0;border:0;background:none;display:grid;place-items:center}
+.list-snippet-favorite:before{content:'';position:absolute;inset:-8px}
+.list-snippet-favorite>img{display:block;width:24px;height:24px}
+.list-snippet-favorite[aria-pressed=true]{background:rgba(255,255,255,.12);border-radius:13px}
+.list-snippet-favorite[aria-pressed=true]>img{filter:sepia(1) saturate(8) hue-rotate(315deg)}
+.market-list-snippet .basket{position:absolute;right:0;bottom:0;width:40px;height:40px;padding:0;border:0;border-radius:13px;background:none;display:grid;place-items:center;overflow:visible}
+.list-snippet-basket-shape{position:absolute;inset:0;background:#000;pointer-events:none}
+.list-snippet-basket-fill{position:absolute;inset:2px;background:#fd0;border-radius:11px;pointer-events:none}
+.market-list-snippet .basket>img{position:relative;z-index:1;display:block;width:24px;height:24px}

@@ -1,0 +1,19 @@
+// Figma 2108:130257. Prices are design fixtures, not live offers.
+export const FABRIKA_PRODUCTS=Object.freeze([
+ {id:'fabrika-styler',name:'Фен-стайлер с ионизацией Tuvio HBI1412, 7 насадок, сумка для хранения, тёмный металлик',brand:'Tuvio',price:7496,image:'assets/fabrika/da211.png',stock:99,delivery:'Завтра, в пункт выдачи'},
+ {id:'fabrika-case',category:'cases',name:'Чехол силиконовый Commo Shield для iPhone 18 Pro',brand:'Commo',price:978,image:'assets/fabrika/403ee.png',stock:99,delivery:'Завтра, в пункт выдачи'},
+ {id:'fabrika-powerbank',name:'Пауэрбанк Commo с беспроводной зарядкой, 10 000 мА·ч, 30 Вт',brand:'Commo',price:496,image:'assets/fabrika/2bdcf.png',stock:99,delivery:'Завтра, в пункт выдачи'},
+ {id:'fabrika-cable',name:'Нейлоновый кабель Commo USB-C — USB-C, 60 Вт, 2,2 м',brand:'Commo',price:278,image:'assets/fabrika/6e5a4.png',stock:99,delivery:'Завтра, в пункт выдачи'},
+ {"id":"fabrika-case-blue","name":"Чехол силиконовый Commo Shield для iPhone 18 Pro, синий","brand":"Commo","category":"cases","price":978,"image":"assets/fabrika/products/commo-shield-blue.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-case-light-blue","name":"Чехол силиконовый Commo Shield для iPhone 18 Pro, голубой","brand":"Commo","category":"cases","price":978,"image":"assets/fabrika/products/commo-shield-light-blue.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-case-light-gray","name":"Чехол силиконовый Commo Shield для iPhone 18 Pro, светло-серый","brand":"Commo","category":"cases","price":978,"image":"assets/fabrika/products/commo-shield-light-gray.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-case-beige","name":"Чехол силиконовый Commo Shield для iPhone 18 Pro, бежевый","brand":"Commo","category":"cases","price":978,"image":"assets/fabrika/products/commo-shield-beige.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-case-lime","name":"Чехол силиконовый Commo Shield для iPhone 18 Pro, лаймовый","brand":"Commo","category":"cases","price":978,"image":"assets/fabrika/products/commo-shield-lime.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-case-pink","name":"Чехол силиконовый Commo Shield для iPhone 18 Pro, розовый","brand":"Commo","category":"cases","price":978,"image":"assets/fabrika/products/commo-shield-pink.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-stage-5","name":"Портативная колонка Commo Stage 5, 5 Вт, графитовая","brand":"Commo","category":"speakers","price":1990,"image":"assets/fabrika/products/commo-stage-5.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-immersive","name":"Беспроводные наушники Commo Immersive с активным шумоподавлением, графитовые","brand":"Commo","category":"headphones","price":5990,"image":"assets/fabrika/products/commo-immersive.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-core-45","name":"Зарядное устройство Commo Core 45, 45 Вт, 2 × USB-C","brand":"Commo","category":"chargers","price":1990,"image":"assets/fabrika/products/commo-core-45.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+ {"id":"fabrika-bibb-40","name":"Автомобильное зарядное устройство Commo Bibb, 40 Вт, 2 × USB-C","brand":"Commo","category":"chargers","price":1290,"image":"assets/fabrika/products/commo-bibb-40.png","imageFit":"contain","stock":99,"delivery":"Завтра, в пункт выдачи"},
+]);
+export const fabrikaProductById=id=>FABRIKA_PRODUCTS.find(p=>p.id===id);
+export const fabrikaDetails=p=>({brand:p.brand,title:p.name,subtitle:null,description:p.name,nutrition:null,characteristics:[{label:'Бренд',value:p.brand}],reviews:null});

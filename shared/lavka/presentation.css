@@ -1,0 +1,34 @@
+/* Presentation only. Product typography and geometry stay inside .viewport. */
+body { background:#fff; background-image:none; }
+.workspace { justify-content:flex-start; padding:10px 30px 40px; gap:24px; }
+.prototype-brief { align-self:flex-start; width:450px; max-width:100%; color:#777; text-align:left; font:400 14px/20px 'YS Text',Arial,sans-serif; text-transform:uppercase; letter-spacing:normal; font-feature-settings:normal; }
+.prototype-brief p { margin:8px 0; }
+.device-space { height:calc((var(--screen-height) + 2 * var(--frame-inset-y)) * var(--device-scale)); }
+.device { height:calc(var(--screen-height) + 2 * var(--frame-inset-y)); padding:var(--frame-inset-y) var(--frame-width); border:0; background:transparent; box-shadow:none; }
+.device::after { content:''; position:absolute; inset:0; z-index:100; background:url('assets/device/iphone-16-black-3x.png') center / 100% 100% no-repeat; pointer-events:none; }
+.dynamic-island { background:#000; }
+.runtime-message { color:#191817; }
+.playback-toggle { color:#191817; background:#f3f3f3; border-color:#e6e6e6; }
+.playback-toggle:hover { color:#000; background:#e9e9e9; }
+.phone-preview .prototype-brief, .phone-preview .device::after { display:none; }
+.phone-preview .device { padding:0; }
+@media(max-width:480px) { .workspace { padding:10px 20px 30px; } }
+
+.prototype-brief .brief-label { color:#000; }
+
+/* Centered desktop presentation with a fixed 100px gap. */
+.workspace{display:grid;grid-template-columns:auto minmax(0,450px);justify-content:center;align-content:start;align-items:start;column-gap:100px;row-gap:20px;padding:24px 30px}
+.prototype-brief{grid-column:2;grid-row:1;justify-self:start;align-self:start}
+.prototype-brief p:first-child{margin-top:0}
+.device-space{grid-column:1;grid-row:1;justify-self:center;align-self:start}
+.playback-toggle{grid-column:1;justify-self:center}
+.phone-preview .workspace{display:flex}
+@media(max-width:619px){.workspace{grid-template-columns:minmax(0,1fr);padding:24px 20px;gap:24px}.device-space{grid-column:1;grid-row:1;justify-self:center}.prototype-brief{grid-column:1;grid-row:2}.playback-toggle{grid-column:1}}
+
+.prototype-brief a.brief-label{text-decoration:none}
+.prototype-brief a.brief-label:hover{text-decoration:underline}
+
+/* Prototype descriptions live in documentation and are shown by the skill on request. */
+.workspace{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:20px;padding:24px 30px}
+.device-space{align-self:center}
+@media(max-width:619px){.workspace{padding:24px 20px}}

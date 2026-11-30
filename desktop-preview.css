@@ -1,0 +1,8 @@
+/* Shared desktop presentation approved on 2026-10-02. */
+html { height: 100%; }
+body.desktop-preview { box-sizing: border-box; height: 100%; margin: 0; padding: 16px; overflow: hidden; background: #fff; }
+.desktop-preview .browser-window { box-sizing: border-box; height: 100%; width: 100%; border: 1px solid #ddd; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.desktop-preview .browser-page { overflow: auto; min-height: 0; flex: 1; outline: none; background: #fff; }
+@media (max-width: 680px) {
+  body.desktop-preview { padding: 8px; }
+}

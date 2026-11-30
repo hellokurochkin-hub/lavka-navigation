@@ -1,0 +1,51 @@
+/* Phone visitors see the app, not the desktop demonstration stand. Loaded last. */
+html.phone-preview { --scenario-panel-height:0px!important; --scenario-control-height:0px!important; }
+html.phone-preview .scenario-panel { display:none!important; }
+html.phone-preview .workspace { position:fixed; inset:0; width:100%; height:var(--app-viewport-height,100dvh)!important; min-height:0; margin:0; padding:0; }
+html.phone-preview .device-space,
+html.phone-preview .device,
+html.phone-preview .viewport { width:100%!important; height:100%!important; min-height:0; max-height:none; border-radius:0; }
+html.phone-preview .device { padding:0; border:0; box-shadow:none; zoom:1; transform:none; }
+html.phone-preview .device::after { display:none!important; }
+html.phone-preview .fb-status,
+html.phone-preview .review-status,
+html.phone-preview .review-home,
+html.phone-preview .home-indicator { display:none!important; }
+html.phone-preview .review-viewer { --viewer-height:100%; }
+html.phone-preview .viewport { cursor:auto; }
+html.phone-preview.keyboard-open .fb-bottom { visibility:hidden; pointer-events:none; }
+
+/* Safari / standalone: one viewport, one safe area, no desktop stand. */
+html.phone-preview {
+  --phone-safe-top:env(safe-area-inset-top,0px);
+  --phone-safe-bottom:env(safe-area-inset-bottom,0px);
+  --phone-dock-bottom:max(12px,var(--phone-safe-bottom));
+  --status-height:var(--phone-safe-top);
+  --home-height:var(--phone-safe-bottom);
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+}
+html.phone-preview.keyboard-open { --phone-safe-bottom:0px; --home-height:0px; }
+html.phone-preview body { position:fixed; inset:0; margin:0; overflow:hidden; }
+html.phone-preview .workspace {
+  inset:var(--app-viewport-top,0px) 0 auto;
+  padding:0 env(safe-area-inset-right,0px) 0 env(safe-area-inset-left,0px)!important;
+  box-sizing:border-box;
+}
+html.phone-preview .viewport,html.phone-preview .viewport * { cursor:auto!important; }
+html.phone-preview .viewport :is(input,textarea,[contenteditable=true]) { cursor:text!important; font-size:16px!important; }
+html.phone-preview .prototype-keyboard,html.phone-preview .tap-feedback,
+html.phone-preview .prototype-brief,html.phone-preview .playback-toggle { display:none!important; }
+html.phone-preview #phone[data-glass-tabbar=true] .fb-bottom { padding-bottom:var(--phone-dock-bottom); }
+html.phone-preview #phone[data-glass-tabbar=true][data-bottom-close=true] .fb-bottom-close { bottom:var(--phone-dock-bottom); }
+html.phone-preview [data-glass-tabbar=true] .home-screen>.app-tabbar[data-style=market-home] { padding-bottom:var(--phone-dock-bottom); }
+html.phone-preview[data-glass-tabbar=true] .home-screen>.app-tabbar[data-style=market-home] { padding-bottom:var(--phone-dock-bottom); }
+html.phone-preview .fb-suggest { padding-bottom:16px; }
+html.phone-preview .fb-scroll { scroll-padding-bottom:calc(160px + var(--phone-safe-bottom)); }
+html.phone-preview .km-dock { padding-bottom:var(--phone-safe-bottom); }
+html.phone-preview.keyboard-open :is(.app-tabbar,.bottom-dock) { visibility:hidden; pointer-events:none; }
+@media (orientation:landscape) and (max-height:500px) {
+  html.phone-preview .km-sheet { top:8px; }
+  html.phone-preview .km-hero { height:60vh; min-height:180px; }
+  html.phone-preview .km-hero>img { height:100%; }
+}

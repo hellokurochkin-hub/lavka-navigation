@@ -1,0 +1,3 @@
+/* Shared by the host and embedded screens. Keep bottom layout spacing;
+   hide only the decorative home indicator drawn by this web prototype. */
+.home-indicator>span,.fb-home-indicator>span,.keyboard-home-indicator{visibility:hidden!important}

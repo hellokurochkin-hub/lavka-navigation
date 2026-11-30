@@ -1,0 +1,48 @@
+/* Full-height reviews; only the final handoff deliberately reveals another feed. */
+.viewer .review-progress,.viewer .home-indicator{display:none}
+/* The scroll region receives programmatic focus, not an interactive control ring. */
+.viewer .review-feed:focus{outline:none}
+.viewport:has(>.viewer:not([hidden])){background:#000}
+.viewer .review-slide{height:100%;min-height:0;margin-bottom:0}
+.viewer .review-visual{height:calc(100% - 132px)}
+.viewer .review-footer{height:132px;padding:20px}
+.viewer .viewer-footer-spacer{display:none}
+.viewer[data-review-hypothesis] .market-logo{opacity:0}
+.viewer[data-review-collection=general] .market-logo{opacity:1}
+.viewer[data-review-hypothesis] .viewer-status{background:none}
+.viewer[data-review-hypothesis]::before{content:'';position:absolute;z-index:6;inset:0 0 auto;height:220px;pointer-events:none;background:linear-gradient(rgba(33,32,31,.54),transparent)}
+.viewer[data-review-hypothesis] .viewer-nav,.viewer[data-review-hypothesis] .viewer-status,.review-tabs{opacity:var(--handoff-chrome-opacity,1)}
+.review-tabs{position:absolute;z-index:8;top:var(--status-height);left:50%;transform:translateX(-50%);display:flex;gap:20px;height:33px;white-space:nowrap}
+.review-tabs button{padding:6px 0 11px;position:relative;font-size:13px;line-height:14px;font-weight:400;color:rgba(248,247,245,.54)}
+.review-tabs button[aria-selected=true]{font-weight:500;color:#f7f6f5}
+.review-tabs button[aria-selected=true]::after{position:absolute;content:'';height:3px;bottom:0;left:2px;right:2px;background:#f7f6f5;border-radius:2px 2px 0 0}
+.review-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.viewer[data-store-products] .market-logo{top:calc(var(--status-height) + 15px);opacity:1}
+.viewer[data-store-products]::before{content:'';position:absolute;z-index:6;inset:0 0 auto;height:calc(var(--status-height) + 100px);background:linear-gradient(to bottom,rgba(0,0,0,.68) 0,rgba(0,0,0,.68) calc(var(--status-height) + 44px),transparent 100%);pointer-events:none}
+/* Shade belongs below the controls: the status layer is above navigation. */
+.viewer[data-store-products] .viewer-status{background:none;pointer-events:none}
+.review-author .review-initial{display:grid;place-items:center;border-radius:50%;width:32px;height:32px;flex:none;background:#ffffff26;font-size:13px;font-weight:500}
+.review-photo-slide .review-progress,.review-photo-slide .playback-controls,.review-photo-slide .video-tap{display:none}
+.review-handoff{position:absolute;z-index:5;left:0;right:0;top:calc(100% - var(--handoff-peek,60px));height:100%;transform:translateY(calc(-1 * var(--handoff-lift,0px)));border-radius:24px;overflow:hidden;background:#242424;touch-action:none;isolation:isolate;opacity:1;transition:opacity 140ms ease-out}
+.review-handoff.is-leaving{opacity:0;pointer-events:none}
+.handoff-preview{height:100%;pointer-events:none;background:#000}
+.handoff-preview .review-slide{height:100%;min-height:0;margin:0}
+.handoff-preview .review-photo{filter:blur(var(--handoff-blur,6px));transform:translateY(var(--handoff-media-offset,-150px)) scale(calc(1 + .045 * (1 - var(--handoff-progress,0))));pointer-events:none}
+.handoff-preview .playback-controls,.handoff-preview .video-tap{display:none}
+.handoff-preview .review-panel,.handoff-preview .review-progress,.handoff-preview .review-footer{opacity:var(--handoff-open,0)}
+.handoff-shade{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.27),transparent 60%);opacity:calc(1 - var(--handoff-progress,0));pointer-events:none}
+.handoff-cue{position:absolute;top:0;height:calc(var(--handoff-peek,60px) + var(--handoff-lift,0px));justify-content:center;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;color:rgba(255,255,255,.96);font-weight:400;font-size:13px;line-height:16px;text-shadow:0 1px 8px #0003}
+.handoff-label{font-size:calc(13px + 3px * var(--handoff-progress,0));line-height:calc(15px + 3px * var(--handoff-progress,0));white-space:nowrap}
+.handoff-arrow{display:block;flex:none;width:32px;height:12px;opacity:.55}
+.handoff-cue.is-armed{color:#fff}
+.handoff-keyboard:focus-visible{clip-path:none;width:auto;height:auto;left:50%;top:56px;transform:translateX(-50%);padding:8px;border-radius:8px;background:#191817;color:white;z-index:2;white-space:nowrap}
+.viewer[data-review-hypothesis]:not([data-review-collection=general]) #review-feed>.review-slide:last-of-type .review-visual{height:calc(100% - 132px - var(--handoff-peek,60px))}
+@media(hover:hover) and (pointer:fine){
+ .viewer[data-handoff-available] .review-feed,.viewer[data-handoff-available] .review-visual,.viewer[data-handoff-available] .review-video,.viewer[data-handoff-available] .video-tap,.viewer[data-handoff-available] .review-handoff{cursor:grab}
+ .viewer[data-handoff-dragging],.viewer[data-handoff-dragging] *{cursor:grabbing!important;user-select:none}
+}
+.handoff-boundary{touch-action:none}
+.viewer[data-handoff-state=committing] .handoff-cue{opacity:0;transition:opacity 180ms}
+@media(prefers-reduced-motion:reduce){.review-handoff{transition:none}.handoff-label{font-size:13px;line-height:15px}.viewer[data-handoff-state=committing] .handoff-cue{transition:none}}
+
+html:has(#viewer:not([hidden])),body:has(#viewer:not([hidden])){background:#000}

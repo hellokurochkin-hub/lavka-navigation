@@ -1,0 +1,52 @@
+/* Campaign: plain toolbar2584:81176 at the top; Floating2511:94990 on scroll. */
+.promotion-overlay{position:absolute;inset:0;z-index:30;isolation:isolate}
+.promotion-drag{position:absolute;inset:0 0 auto;height:12px;z-index:30;touch-action:none}
+#phone .promotion-sheet .fabrika-app{--fb-top:4px;inset:0;background:#fff}
+#phone .promotion-sheet :is(.fb-status,.fb-chrome,.fb-bottom,.fb-reverse-filters,.fb-shop-pill,.fb-default-search){display:none!important}
+#phone .promotion-sheet .fb-header{top:0;background:transparent;height:72px;pointer-events:none}
+#phone .promotion-sheet [data-header=full] .fb-header{background:#fff}
+#phone .promotion-sheet .fb-header button,#phone .promotion-sheet .fb-header form{pointer-events:auto}
+#phone .promotion-sheet .fb-scroll{inset:0;overflow:auto;padding:72px 0 max(24px,env(safe-area-inset-bottom,0px));background:#fff}
+#phone .promotion-sheet .fb-section-surface{padding-top:0;border-radius:0}
+#phone .promotion-sheet .fb-home{padding-top:0;background:#fff}
+#phone .promotion-sheet .fb-floating-nav{display:flex;inset:16px 16px auto;padding:0;justify-content:center;align-items:center;height:40px}
+#phone .promotion-sheet [data-header=full] .fb-floating-nav{opacity:0;visibility:hidden;pointer-events:none}
+#phone .promotion-sheet [data-header=compact] .fb-floating-nav{opacity:1;visibility:visible;transform:none}
+#phone .promotion-sheet [data-fb-back][hidden]{display:none!important}
+#phone .promotion-sheet .fb-floating-nav>.fb-kirill-share{display:grid;position:absolute;right:0;top:0}
+#phone .promotion-sheet .fb-floating-nav>.fb-compact-search{display:flex!important;max-width:calc(100% - 104px);width:auto;height:32px;padding:7px 10px;gap:4px;font:400 13px/14px 'YS Text';letter-spacing:0}
+#phone .promotion-sheet .fb-compact-search span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#phone .promotion-sheet .fb-floating-nav>button{background:#fff;border:1px solid #ffffff26;border-radius:20px;box-shadow:0 3px 6px #0000001a,0 0 1px #0000001a;color:#191817}
+#phone .promotion-sheet .fb-header img{filter:none;opacity:1}
+#phone .promotion-sheet .fb-floating-nav>[data-fb-back],#phone .promotion-sheet .fb-kirill-share{width:40px;height:40px;padding:10px}
+#phone .promotion-sheet .fb-toolbar{height:72px;padding:16px;gap:6px;background:transparent}
+#phone .promotion-sheet .fb-toolbar>.fb-toolbar-button{display:grid;width:40px;height:40px;padding:10px;background:var(--basic-control-control-secondary);border:0;box-shadow:none}
+#phone .promotion-sheet .fb-toolbar>.fb-toolbar-button img{transform:none;width:20px;height:20px}
+#phone .promotion-sheet .fb-search{height:40px;gap:8px;padding:0 12px;background:var(--basic-control-control-secondary);border:0;box-shadow:none}
+#phone .promotion-sheet .fb-search>img{flex:none;width:16px;height:16px}
+#phone .promotion-sheet .fb-search input{height:40px;color:#191817;font:400 16px/18px 'YS Text';letter-spacing:-.04px}
+#phone .promotion-sheet .fb-search input::placeholder{color:#8c8a87}
+#phone .promotion-sheet .fb-search-clear{background:transparent;color:#191817}
+#phone .promotion-sheet .fb-suggest{inset:64px 0 0;padding-top:8px}
+#phone .promotion-sheet .fb-suggest-chips:empty{display:none}
+#phone .promotion-sheet .fb-suggest-empty{margin:12px 2px;color:#8c8a87;font:400 16px/20px 'YS Text'}
+#phone .promotion-sheet .fb-listing-filters{position:static;margin-top:0}
+#phone .promotion-sheet .fb-listing-filters .fb-filters{height:40px;padding:4px 16px 8px}
+/* Match the store image rule's specificity so the ad-only SVG stays hidden
+   in normal and reverse-scroll filter rows. */
+.fabrika-app .fb-filters .fb-ad-filter-icon{display:none}
+#phone .promotion-sheet .fb-filters .fb-ad-filter-icon{display:block;width:16px;height:16px}
+#phone .promotion-sheet .fb-filters .sort-icon,#phone .promotion-sheet .fb-filters [aria-label="Фильтры"]>img:not(.fb-ad-filter-icon){display:none}
+#phone .promotion-sheet .fb-toolbar .fb-share-cross{display:block}
+#phone .promotion-sheet [data-searching=true] .fb-floating-nav{display:none!important}
+#phone .promotion-sheet [data-searching=true] .fb-toolbar{display:flex;opacity:1;visibility:visible;transform:none;transition:none}
+#phone .promotion-sheet [data-searching=true] .fb-toolbar>[data-fb-header-action]{display:grid}
+/* Suggest editing state: plain toolbar, Figma2581:41131; Close keeps the
+   advertising context action instead of the reference's Share. */
+#phone .promotion-sheet [data-searching=true] .fb-header{height:56px}
+#phone .promotion-sheet [data-searching=true] .fb-toolbar{height:56px;padding:8px 16px 8px 8px;gap:6px}
+#phone .promotion-sheet [data-searching=true] .fb-toolbar>button{background:transparent;border:0;box-shadow:none}
+#phone .promotion-sheet [data-searching=true] .fb-search{height:40px;padding:0 0 0 16px;gap:0;background:var(--basic-control-control-secondary);border:0;box-shadow:none}
+#phone .promotion-sheet [data-searching=true] .fb-search input{height:40px;font:400 16px/18px 'YS Text';letter-spacing:-.04px}
+#phone .promotion-sheet [data-searching=true] .fb-search-clear{display:grid;place-items:center;width:40px;height:40px;flex:none}
+#phone .promotion-sheet [data-searching=true] .fb-search-clear[hidden]{display:none}

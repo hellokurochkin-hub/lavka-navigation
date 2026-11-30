@@ -1,0 +1,5 @@
+
+/* Center the glyph independently of badge size and border thickness. */
+.count-badge{display:inline-flex;align-items:center;justify-content:center;line-height:1;letter-spacing:0;font-variant-numeric:tabular-nums}
+.add-button .count-badge{line-height:1}
+.count-badge[hidden]{display:none}

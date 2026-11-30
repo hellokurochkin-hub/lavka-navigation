@@ -1,0 +1,28 @@
+/* Optional local hypothesis: the existing shop Close moves into upper Back. */
+.scenario-navbar-exit + .scenario-store-row{margin-top:20px}
+#phone[data-navbar-exit=true][data-glass-tabbar=true][data-bottom-close=true] .fb-bottom nav{margin-right:20px}
+#phone[data-navbar-exit=true] .fb-bottom>.fb-bottom-close{display:none!important}
+
+/* Dark root: ghost Back/Share; retain their 40px targets and white glyphs. */
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark .fb-toolbar>[data-fb-back]{display:flex!important;width:40px;height:40px;padding:10px;flex:none;border-radius:20px;background:transparent;box-shadow:none}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark .fb-toolbar>[data-fb-header-action=share]{background:transparent;box-shadow:none}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark .fb-toolbar>[data-fb-back]>img{filter:brightness(0) invert(1);transform:none}
+#phone[data-navbar-exit=true] .fabrika-app[data-shop-root-header=true] .fb-floating-nav>[data-fb-back]{display:flex!important;position:absolute;left:16px;top:0}
+#phone[data-navbar-exit=true] .fabrika-app[data-shop-root-header=true] .fb-floating-nav>.fb-compact-search{max-width:calc(100% - 132px)}
+
+/* Cart shares the same dark-to-floating navbar as Home and Favorites. */
+#phone[data-navbar-exit=true] .fabrika-app[data-view=cart][data-section-header=true]{--section-top:calc(var(--fb-top) + 60px);background:var(--fb-nav-bg)}
+#phone[data-navbar-exit=true] .fabrika-app[data-view=cart][data-section-header=true] .fb-header{display:block}
+#phone[data-navbar-exit=true] .fabrika-app[data-view=cart] .fb-toolbar{display:flex;height:60px;padding:8px 16px 12px}
+#phone[data-navbar-exit=true] .fabrika-app[data-view=cart][data-section-header=true] .fb-scroll{background:var(--fb-nav-bg)}
+#phone[data-navbar-exit=true] .fabrika-app[data-view=cart][data-section-header=true] .fb-section-surface{border-radius:24px 24px 0 0}
+#phone[data-navbar-exit=true] .fabrika-app[data-view=cart][data-header=compact] .fb-chrome{height:calc(var(--fb-top) + 48px)}
+
+/* Figma search 2210:18779 / toolbar 2691:58632. Ghost root navbar only. */
+.fabrika-app .fb-toolbar .fb-navbar-source-icon{display:none}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark:not([data-searching=true]) .fb-toolbar{height:60px;padding:8px 0 12px;gap:8px}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark:not([data-searching=true]) .fb-toolbar>.fb-toolbar-button{display:grid!important;place-items:center;width:40px;height:40px;padding:0;background:transparent;box-shadow:none}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark:not([data-searching=true]) .fb-toolbar>.fb-toolbar-button>img:not(.fb-navbar-source-icon){display:none}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark:not([data-searching=true]) .fb-toolbar>.fb-toolbar-button>.fb-navbar-source-icon{display:block;filter:none;transform:none;flex:none}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark:not([data-searching=true]) .fb-toolbar .fb-navbar-back-icon{width:24px;height:24px}
+#phone[data-navbar-exit=true] .fabrika-app.fb-dark:not([data-searching=true]) .fb-toolbar .fb-navbar-share-icon{width:40px;height:40px}

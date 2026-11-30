@@ -1,0 +1,35 @@
+/* Ordinary model page retained from «Обзоры на КМ»; data is the selected coffee. */
+#market-product-page{position:absolute;inset:0;z-index:22;overflow:hidden;background:#fff;font:400 13px/14px 'YS Text';font-synthesis:none;--figma-phone-width:100%;--figma-phone-height:100%}
+#market-product-page[hidden]{display:none!important}
+#market-product-page *{box-sizing:border-box}
+#market-product-page p{margin:0}
+#market-product-page .design-section,#market-product-page .product-tabbar{width:100%}
+#market-product-page .product-scroll{padding-bottom:154px}
+#market-product-page .f11,#market-product-page .f12{width:100%}
+#market-product-page .f13{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+#market-product-page [data-section="6028:21548"]{height:auto!important;min-height:81px}
+#market-product-page .f32,#market-product-page .f33{width:100%;height:auto}
+#market-product-page .f34,#market-product-page .f35,#market-product-page .f36{display:none}
+#market-product-page .f37{max-width:100%;white-space:normal}
+#market-product-page .floating-navbar-start>button{position:relative;display:block;width:42px;height:40px;flex:none}
+#market-product-page .floating-navbar-start,#market-product-page .floating-navbar-actions{background:rgba(255,255,255,.9)}
+#market-product-page .updated-review-thumbs{width:148px;height:56px;border-radius:13px;background:#f5f3f1}
+#market-product-page .updated-about{height:auto;min-height:115px}
+#market-product-page .about-copy{max-height:none}
+#market-product-page .seller-logo{background:#fff}
+#market-product-page .market-page-counter{display:flex;align-items:center;justify-content:space-between;flex:1;height:48px;background:#fce000;border-radius:16px;font:500 16px/18px 'YS Text'}
+#market-product-page .market-page-counter button{width:48px;height:48px;font-size:24px}
+#market-product-page .market-page-counter[hidden],#market-product-page [data-market-action=add][hidden]{display:none!important}
+#market-product-page .floating-navbar button:focus-visible{outline:2px solid #191817;border-radius:20px}
+.phone-preview #market-product-page .product-scroll{padding-bottom:calc(114px + env(safe-area-inset-bottom,0px))}
+
+#market-product-page .f30,#market-product-page .f31,#market-product-page .f32{width:100%;height:auto}
+#market-product-page .f33{display:none}
+#market-product-page .f37{width:auto;height:auto;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#market-product-page .f39,#market-product-page .f47,#market-product-page .f51,#market-product-page .f83,#market-product-page .f84,#market-product-page .f85,#market-product-page .f86,#market-product-page .f87,#market-product-page .f88,#market-product-page .f89{width:auto}
+#market-product-page .f38{width:100%}
+#market-product-page .about-tab{width:auto!important}
+#market-product-page .about-tab:not(.about-tab-active) .about-tab-underline{display:none}
+#market-product-page .about-tab-active:after{content:'';position:absolute;left:2px;right:2px;bottom:0;height:3px;border-radius:2px 2px 0 0;background:#191817}
+
+#market-product-page .f45,#market-product-page .f46,#market-product-page .f50{width:auto}

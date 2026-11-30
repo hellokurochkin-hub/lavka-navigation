@@ -1,0 +1,33 @@
+/* Search entry is a full page: Figma 82:26124. Store entry remains a sheet. */
+.km-overlay[data-presentation=page] .km-backdrop{display:none}
+.km-overlay[data-presentation=page] .km-sheet{inset:0;border-radius:0;box-shadow:none}
+.km-overlay[data-presentation=page] .km-drag-area{display:none}
+.km-search-page-open .km-fixed-status{display:none}
+.km-search-status{position:absolute;top:0;left:0;right:0;height:54px;background:white;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:0}
+.km-search-status>img:first-child{position:absolute;left:0;top:0;width:138px;height:54px}
+.km-search-status>img:last-child{position:absolute;right:0;top:0;width:143px;height:54px}
+.km-search-head{position:absolute;top:54px;left:0;right:0;height:42px;background:#fff;z-index:9;display:flex;align-items:flex-start;gap:8px;padding:0 16px 10px}
+.km-lavka-logo{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:9px;background:#0fb3fa;border:1px solid rgba(49,34,12,.16)}
+.km-search-head>div{padding-top:2px}
+.km-search-head strong{display:block;font:700 16px/18px 'YS Text';letter-spacing:-.04px}
+.km-search-head small{display:block;font:400 9px/10px 'YS Text';letter-spacing:.045px;color:rgba(29,25,19,.51)}
+.km-search-product .km-scroll{position:absolute;inset:96px 0 0;padding-bottom:154px}
+.km-search-product .km-hero{height:365px;border:4px solid #fff;padding:0 4px 16px;background:#f8f8f8;border-radius:24px}
+.km-search-product .km-hero>img{height:326px;width:100%;object-fit:contain}
+.km-search-product .km-actions{top:104px;right:8px}
+.km-search-back{position:absolute;top:104px;left:12px;z-index:7;display:flex;align-items:center;gap:12px;height:40px;padding:0 12px;border-radius:100px;background:rgba(255,255,255,.9);box-shadow:0 0 1px rgba(0,0,0,.1),0 3px 6px rgba(0,0,0,.1)}
+.km-search-back button{display:grid;place-items:center;width:24px;height:40px;border:0;padding:0;background:transparent}
+.km-search-product .km-dock{height:138px}
+.km-search-product .km-buy-wrap{padding:8px 8px 0}
+.km-search-product .km-buy{height:48px}
+.km-shop-tabs{height:48px;display:flex}
+.km-shop-tabs button{display:grid;place-items:center;flex:1;background:#fff;border:0;padding:0}
+.km-shop-tabs img{width:24px;height:24px}
+.km-shop-tabs button:first-child img{transform:translate(.18px,2.04px)}
+.km-search-product .km-dock>.home-indicator{position:absolute;bottom:0;left:0;right:0;height:34px}
+.km-search-product .km-reviews{padding-top:20px}
+.phone-preview .km-search-status{display:none}
+.phone-preview .km-search-head{top:env(safe-area-inset-top,0px)}
+.phone-preview .km-search-product .km-scroll{top:calc(42px + env(safe-area-inset-top,0px));padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
+.phone-preview .km-search-product .km-actions,.phone-preview .km-search-back{top:calc(50px + env(safe-area-inset-top,0px))}
+.phone-preview .km-search-product .km-dock{height:calc(104px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px)}

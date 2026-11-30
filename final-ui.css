@@ -1,0 +1,77 @@
+/* Final Figma 14366:131272, 24 September 2026. Scene stays white. */
+#phone{--basic-background-bg-floating:#fff;--basic-border-divider-divider-primary:rgba(68,45,13,.08);--border-active:#3d3c3a;--price-term:#266e38;--primary-static:#191817;--header-primary:#191817;--text-secondary-solid:#8c8a87;--dock-border:rgba(255,255,255,.15);--basic-border-divider-border-button-primary:#fff;--shadow-bottomday-far:0 0 1px rgba(0,0,0,.1),0 5px 10px rgba(0,0,0,.06),0 8px 20px rgba(0,0,0,.06);color:var(--basic-content-text-primary);background:var(--basic-background-bg-primary)}
+#phone[data-theme="dark"]{--basic-background-bg-primary:#2a2927;--basic-background-bg-secondary:#3d3c3a;--basic-background-bg-floating:#3d3c3a;--basic-content-text-primary:#f7f6f5;--basic-content-text-secondary:rgba(248,247,245,.54);--basic-content-text-invert-primary:#191817;--basic-control-control-secondary:rgba(248,247,245,.12);--basic-border-divider-border-primary:rgba(248,247,245,.15);--basic-border-divider-divider-primary:rgba(248,247,245,.1);--basic-system-pullindicator:#8c8a87;--border-active:#faf9f7;--price-term:#0bb35c;--header-primary:#e0deda;--text-secondary-solid:#9e9b98;--dock-border:rgba(248,247,245,.12);color-scheme:dark}
+#app-surface,.store-header,.status-bar,.search-form,.bottom-dock,.tabbar,.tab,.cart-header{background:var(--basic-background-bg-primary)}
+.store-header .lavka-logo{border-color:var(--basic-border-divider-border-primary)}
+.search-field,.stepper,.promo-field{background:var(--basic-control-control-secondary)}
+.search-field input,.promo-field input{color:var(--basic-content-text-primary)}
+.search-field input::placeholder,.promo-field input::placeholder{color:var(--basic-content-text-secondary)}
+.bottom-dock{padding-bottom:calc(48px + var(--home-height));box-shadow:0 -1px 5px rgba(0,0,0,.05)}
+.bottom-dock::before{content:'';position:absolute;left:0;top:0;right:0;height:24px;border-radius:24px 24px 0 0;border-top:.5px solid var(--dock-border);pointer-events:none}
+.tabbar,.tab{height:48px;min-height:48px}
+.tab[data-page="catalog"]>img{width:24px;height:24px}
+.bottom-dock>.home-indicator>span{width:144px;background:var(--basic-content-text-primary)}
+.cart-open .bottom-dock>.home-indicator>span{width:133px}
+.add-button{border-color:var(--basic-background-bg-primary);color:var(--primary-static)}
+.count-badge{border-color:var(--basic-background-bg-primary)}
+.added-product{height:100px}
+.added-summary{height:44px;padding:0 12px}
+.added-summary .added-image,.added-summary .added-body{height:40px}
+.added-body p{font-weight:500}
+.added-image img{background:var(--basic-background-bg-secondary)}
+.added-controls{height:56px;padding:4px 8px;gap:6px}
+.added-controls>.stepper,.buy-now{height:48px;color:var(--basic-content-text-primary);background:var(--basic-control-control-secondary)}
+.store-cart,.unavailable-products,.pay-promo,.cart-total{background:var(--basic-background-bg-secondary)}
+.cart-store-heading p{color:var(--text-secondary-solid)}
+.cart-header .cart-address{color:var(--basic-content-text-primary)}
+.lavka-option{border-color:var(--basic-border-divider-border-primary);padding:11px 16px}
+.lavka-option.selected{border-color:var(--border-active);padding:11px 16px}
+.lavka-option b{color:var(--header-primary)}
+.lavka-option>span,.promo-copy small,.cart-item .arrival,.split-schedule p{color:var(--basic-content-text-secondary)}
+.cart-price{color:var(--price-term)}
+.cart-item .arrival b,.total-without,.split-copy,.recommendation-split>span:last-child,.recommendation-detail{color:var(--basic-content-text-primary)}
+.cart-item .stepper,.promo-field{background:var(--basic-control-control-secondary)}
+.cart-total{border-color:var(--basic-background-bg-secondary)}
+.total-divider{background:var(--basic-border-divider-divider-primary)}
+.total-meta .benefit{color:#f5523a}
+.total-pay{color:var(--price-term)}
+.split-widget{border-color:var(--basic-background-bg-secondary);background:var(--basic-background-bg-primary)}
+.split-settings{border-color:var(--basic-border-divider-border-primary)}
+.split-schedule>div>span{background:var(--basic-system-pullindicator)}
+.split-schedule>div:first-child>span{background:var(--basic-content-text-primary)}
+.split-schedule>div:last-child p,.recommendation-rating span,.recommendation-arrival span,.recommendation-shop{color:var(--basic-content-text-secondary)}
+.cart-open .tabbar{border-color:var(--basic-border-divider-divider-primary)}
+.cart-open .bottom-dock::before{display:none}
+.checkout-button,.yellow-button{color:var(--primary-static)}
+.checkout-button{border-color:var(--basic-control-control-primary)}
+/* Figma 14411:55221: light sticky checkout, white 2px border + BottomDay/Far. */
+#phone[data-theme="light"] .checkout-button{border-color:var(--basic-border-divider-border-button-primary);box-shadow:var(--shadow-bottomday-far)}
+.delivery-sheet{background:var(--basic-background-bg-floating);font-feature-settings:"lnum" 1,"pnum" 1}
+.sheet-backdrop{background:rgba(33,32,31,.54);animation:none}
+.delivery-sheet .home-indicator>span{background:var(--basic-content-text-primary)}
+.sheet-grab span{background:var(--basic-border-divider-divider-primary)}
+.sheet-content{padding:16px 16px 8px;flex:0 1 auto}
+/* Figma 14367:144685, 28 September: two left-aligned 180px columns at 393px. */
+.delivery-table thead{height:23px;border-color:var(--basic-border-divider-divider-primary)}
+.delivery-table thead tr{height:14px}
+.delivery-table tr{display:flex;justify-content:space-between;gap:1px}
+.delivery-table thead tr{justify-content:flex-start;gap:0}
+.delivery-table th{font-size:13px;line-height:14px;letter-spacing:0}
+.delivery-table :is(th,td),.delivery-table th:first-child{flex:none;width:calc((100% - 1px)/2);text-align:left}
+.delivery-table tbody{gap:16px;padding-top:8px}
+.delivery-table td:last-child .money{align-items:center}
+.sheet-actions{height:72px;padding:8px}
+.sheet-actions .yellow-button{height:56px;min-height:56px;padding:0 24px;background:#fce000;letter-spacing:-.04px;font-feature-settings:inherit}
+/* Theme-aware monochrome assets retain the exact original Figma silhouette. */
+.theme-icon{display:inline-block;flex:none;background:var(--basic-content-text-primary);mask:var(--icon-source) center/contain no-repeat}
+.total-pay>b,.total-heading{color:var(--header-primary)}
+.total-pay>strong{color:var(--price-term)}
+.split-copy p{color:var(--text-secondary-solid)}
+#close-search{position:relative}
+#phone[data-theme="dark"] #close-search img{visibility:hidden}
+#phone[data-theme="dark"] #close-search::after{content:'';position:absolute;inset:12px;background:var(--basic-content-text-primary);mask:url('assets/figma/search-img20PxI20ArrowLeftAlt.svg') center/contain no-repeat}
+#phone[data-theme="dark"] .search-field>img{opacity:.6;filter:brightness(0) invert(1)}
+
+/* Keep scroll geometry fixed; the dock is an overlay, never part of the list. */
+.catalog-scroll{padding-bottom:calc(128px + var(--home-height));overflow-anchor:none}
+.added-product{overflow:hidden}

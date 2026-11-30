@@ -1,0 +1,64 @@
+/* Figma .lavka-delivery-progress, 14375:184938. Shared shop/cart layout. */
+.delivery-meter{display:block;position:relative;width:100%;height:auto;padding:8px;background:transparent;text-align:left;color:var(--basic-content-text-primary);font:400 13px/14px 'YS Text',sans-serif;overflow:hidden}
+.delivery-meter:disabled{opacity:1;cursor:default}
+/* The font shorthand resets inherited number features. Figma uses lining/proportional figures. */
+.delivery-meter{font-feature-settings:"lnum" 1,"pnum" 1}
+.dm-paid{display:flex;flex-direction:column;gap:8px;width:100%;position:relative;opacity:1}
+.dm-summary{display:none;position:relative;align-items:baseline;height:16px;white-space:nowrap}
+.dm-summary>.dm-courier{align-self:center}
+.dm-summary-copy{display:flex;align-items:baseline;white-space:nowrap;min-width:0;line-height:14px}
+.dm-shell{display:flex;align-items:center;gap:4px;width:100%;height:28px;padding:4px 8px 4px 4px;border-radius:16px;background:var(--basic-background-bg-secondary)}
+.dm-courier{position:relative;display:grid;place-items:center;border-radius:50%;background:var(--basic-content-text-primary);flex:none}
+.dm-courier>img{grid-area:1/1;object-fit:contain;max-width:none}
+.dm-courier-14{width:20px;height:20px}
+.dm-courier-12{width:16px;height:16px;margin-right:4px}
+.dm-bar{position:relative;display:flex;align-items:center;gap:4px;flex:1;min-width:0;height:20px}
+.dm-money{display:inline-flex;align-items:baseline;vertical-align:baseline;gap:1px;white-space:nowrap}
+.dm-currency{font-size:11px;line-height:12px;letter-spacing:.0275px}
+.dm-price,.dm-next,.dm-end{flex:none;font-weight:500;padding-top:1px;white-space:nowrap}
+.dm-next,.dm-end,.dm-separator{color:var(--basic-content-text-secondary)}
+.dm-track{position:relative;display:block;flex:1 1 0;min-width:1px;height:4px;border-radius:3px;background:var(--basic-system-pullindicator);overflow:hidden;transform-origin:left center}
+.dm-fill{display:block;width:100%;height:100%;border-radius:0 2px 2px 0;background:var(--basic-content-text-primary);transform:scaleX(0);transform-origin:left center}
+.dm-dot{width:4px;height:4px;flex:none;border-radius:3px;background:var(--basic-system-pullindicator)}
+.delivery-meter[data-variant="two"] .dm-dot{display:none}
+.delivery-meter[data-variant="last"] :is(.dm-dot,.dm-next,.dm-tail){display:none}
+.dm-caption{position:relative;height:14px;white-space:nowrap;text-align:center;font-weight:400}
+.dm-caption-copy{display:block;width:100%;line-height:14px}
+.dm-caption .dm-money{gap:1px}
+.dm-badge{position:absolute;left:50%;top:8px;translate:-50% 0;display:flex;align-items:center;gap:4px;height:28px;padding:4px 8px 4px 4px;border-radius:16px;background:var(--basic-background-bg-secondary);white-space:nowrap;opacity:0;pointer-events:none}
+.dm-badge-text{padding-top:1px}
+.delivery-meter:is([data-variant="free"],[data-variant="fixed"]){height:44px}
+.delivery-meter:is([data-variant="free"],[data-variant="fixed"]) .dm-paid{position:absolute;left:8px;right:8px;width:auto;top:8px;opacity:0;pointer-events:none}
+.delivery-meter:is([data-variant="free"],[data-variant="fixed"]) .dm-badge{opacity:1}
+.delivery-meter[data-surface="shop"] .dm-paid{gap:0}
+/* Caption is 8px closer to the bar; retain flow height for panel/meter transitions. */
+.delivery-meter[data-surface="shop"] .dm-caption{margin-top:8px;top:-8px;overflow:hidden}
+.delivery-meter[data-surface="cart"]{display:flex;flex-direction:column;align-items:stretch;height:58px;padding:16px 12px 8px}
+.delivery-meter[data-surface="cart"] .dm-paid{align-self:stretch;min-width:0;gap:6px}
+.delivery-meter[data-surface="cart"] .dm-summary{display:flex}
+.delivery-meter[data-surface="cart"] .dm-title{font-weight:500}
+.delivery-meter[data-surface="cart"] .dm-hint{color:var(--basic-content-text-secondary);font-weight:400}
+.delivery-meter[data-surface="cart"] .dm-shell{height:12px;padding:0;background:none;gap:0}
+.delivery-meter[data-surface="cart"] .dm-shell>.dm-courier,.delivery-meter[data-surface="cart"] .dm-caption{display:none}
+.delivery-meter[data-surface="cart"] .dm-bar{width:100%;flex:1 0 100%;height:12px;gap:3px;font-size:11px;line-height:12px;letter-spacing:.0275px}
+.delivery-meter[data-surface="cart"] :is(.dm-price,.dm-next,.dm-end){padding:0}
+.delivery-meter[data-surface="cart"] .dm-bar .dm-money{gap:0;align-items:baseline}
+.delivery-meter[data-surface="cart"] .dm-bar .dm-currency{font-size:9px;line-height:10px;letter-spacing:.09px}
+/* Figma 14411:53898 mixes variable Text Medium figures with static Medium currency. */
+.delivery-meter[data-surface="cart"] .dm-bar .dm-money>span:first-child,
+.delivery-meter[data-surface="cart"] .dm-title .dm-currency{font-family:'YS Text Variable',sans-serif;font-weight:500;font-optical-sizing:none;font-variation-settings:"wght" 500,"opsz" 20,"wdth" 100}
+/* Figma rounds each auto-width text layer up to a whole pixel (99: 14px, ₽: 6px). */
+.delivery-meter[data-surface="cart"] .dm-bar .dm-money>span{width:calc-size(max-content,round(up,size,1px));text-align:center}
+.delivery-meter[data-surface="cart"] .dm-track{height:3px;border-radius:4px}
+.delivery-meter[data-surface="cart"] .dm-fill{border-radius:4px}
+.delivery-meter[data-surface="cart"] .dm-dot{width:3px;height:3px}
+.delivery-meter[data-surface="cart"] .dm-badge{top:20px;box-shadow:inset 0 0 0 1px var(--basic-border-divider-border-primary)}
+.delivery-meter[data-surface="cart"]:is([data-variant="free"],[data-variant="fixed"]){padding:20px 12px 10px}
+.delivery-meter[data-surface="cart"]:is([data-variant="free"],[data-variant="fixed"]) .dm-paid{top:16px;left:12px;right:12px}
+.dm-ghost{margin:0;z-index:1}
+.dm-fill[data-motion-renderer="lottie"]{background:transparent;transform:none}
+.dm-lottie-exit{position:absolute;inset:0;display:block;pointer-events:none}
+.dm-fill>svg,.dm-lottie-exit>svg{display:block;width:100%;height:100%;overflow:hidden}
+.theme-dark-asset{display:none}
+[data-theme="dark"] .theme-dark-asset{display:block}
+[data-theme="dark"] .theme-light-asset{display:none}

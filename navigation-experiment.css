@@ -1,0 +1,28 @@
+.scenario-panel{display:block!important}
+@media(max-width:700px){html:not(.phone-preview) .workspace{padding-top:calc(var(--scenario-panel-height,128px) + 48px)!important}}
+.phone-preview .workspace{padding:0!important}
+#experiment-exit{display:none}
+#phone[data-store-active] #app-surface,#phone[data-store-active] #product-modal-root,#phone[data-store-active] #modal-root{visibility:hidden!important;pointer-events:none!important}
+
+.scenario-review-hypothesis{margin-top:0}
+.scenario-panel .scenario-store{margin-top:20px}
+.scenario-panel .scenario-control + .scenario-control{margin-top:16px}
+
+.phone-preview .scenario-panel{height:auto}
+.scenario-panel .scenario-bottom-close[hidden]{display:none}
+
+/* Stand controls, outside the product UI. */
+.scenario-store-row{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:0;width:max-content;max-width:100%}
+.scenario-panel .scenario-store-row .scenario-store{margin-top:0;min-width:0;width:max-content;max-width:100%;flex:none}
+.scenario-panel .scenario-store-row .scenario-store-trigger{width:max-content;max-width:100%}
+.scenario-store-row .scenario-store-trigger span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.scenario-reset{flex:none;align-self:stretch;border:0;border-radius:12px;height:40px;padding:0 12px;background:#f2f2f2;color:#191817;font:400 14px/18px 'YS Text',sans-serif;cursor:pointer;font-synthesis:none}
+.scenario-reset:hover{background:#e8e8e8}
+.scenario-reset:focus-visible{outline:2px solid #191817;outline-offset:3px}
+.scenario-reset:disabled{opacity:.5;cursor:wait}
+
+/* Hide the decorative Home indicator, retaining the existing bottom spacing. */
+#phone .home-indicator>span,#phone .fb-home-indicator>span,#phone .keyboard-home-indicator{visibility:hidden!important}
+
+/* The retired catalog must not occupy a hidden viewport or fetch its photos. */
+#phone[data-store-active] #app-surface{display:none!important}

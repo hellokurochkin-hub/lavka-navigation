@@ -1,0 +1,29 @@
+/* Presentation and input behavior, independent of the Figma product styles. */
+html, body { min-height:100%; overflow-x:hidden; }
+html.phone-preview, .phone-preview body { height:100%; overflow:hidden; overscroll-behavior:none; }
+.viewport { -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; touch-action:manipulation; }
+.viewport input, .viewport textarea, .viewport [contenteditable="true"] { -webkit-user-select:text; user-select:text; -webkit-touch-callout:default; }
+.viewport img { -webkit-user-drag:none; }
+[data-native-scroll] { overscroll-behavior-y:contain; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+[data-native-scroll]::-webkit-scrollbar { display:none; }
+.viewport button { transition:opacity 120ms ease; }
+.viewport button.is-pressed:not(:disabled) { opacity:.65; }
+.tap-feedback { position:fixed; left:0; top:0; width:32px; height:32px; margin:-16px 0 0 -16px; border-radius:50%; border:2px solid #ffffffd9; background:#63636645; box-shadow:0 0 0 1px #19181738; z-index:1000; pointer-events:none; }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .viewport, .viewport * { cursor:url('assets/tap-cursor.svg') 16 16, default; }
+  .viewport input, .viewport textarea, .viewport [contenteditable="true"] { cursor:text; }
+}
+@media (prefers-reduced-motion:reduce) { .viewport button { transition:none; } }
+
+/* Real phones use their own status bar and Home indicator, not nested chrome. */
+.phone-preview { --status-height:env(safe-area-inset-top,0px); --home-height:env(safe-area-inset-bottom,0px); background:#fff; }
+.phone-preview.keyboard-open { --home-height:0px; }
+.phone-preview body { background:#fff; }
+.phone-preview .workspace { height:var(--app-viewport-height,100dvh); min-height:0; padding:0; gap:0; }
+.phone-preview .device-space { width:100%; height:100%; }
+.phone-preview .device { position:relative; width:100%; height:100%; border:0; border-radius:0; box-shadow:none; zoom:1; transform:none; }
+.phone-preview .viewport { width:100%; height:100%; border-radius:0; }
+.phone-preview .status-bar { height:var(--status-height); }
+.phone-preview .status-bar > *, .phone-preview .home-indicator > * { display:none; }
+.phone-preview .home-indicator { height:var(--home-height); padding:0; }
+.phone-preview .playback-toggle { position:absolute; right:12px; bottom:max(12px,env(safe-area-inset-bottom,0px)); z-index:10; }

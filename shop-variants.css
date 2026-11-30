@@ -1,0 +1,222 @@
+/* Product branch from Figma 2308:89294. No route/cart reset on design change. */
+/* Figma updated 28.10: 60% smoothing, INSIDE border, inset image in large slots. */
+.shop-logo{position:relative;display:inline-flex;flex:none;width:var(--shop-logo-size);height:var(--shop-logo-size);background:#fff;overflow:hidden;vertical-align:middle;isolation:isolate}
+.shop-logo-image{position:absolute;inset:var(--shop-logo-inset,1px);z-index:1;display:block;background:#fff}
+.shop-logo-image>img{display:block;width:100%;height:100%;object-fit:contain;outline:none}
+.shop-logo-filter{position:absolute;pointer-events:none}
+.shop-logo>.shop-logo-border{position:absolute;inset:0;z-index:2;width:100%;height:100%;overflow:visible;fill:none;stroke:var(--shop-logo-border-color,rgba(49,34,12,.16));stroke-width:var(--shop-logo-stroke,2);pointer-events:none}
+/* Outside: opaque backing covers the inner stroke half, even for an inactive image. */
+.shop-logo--outside{overflow:visible;background:transparent}
+.shop-logo--outside::before{content:'';position:absolute;inset:0;z-index:1;background:#fff;clip-path:var(--shop-logo-clip)}
+.shop-logo--outside .shop-logo-image{z-index:2}
+.shop-logo--outside>.shop-logo-border{z-index:0}
+.fb-compact-search,.kirill-share-icon,.kirill-store-icon,.fb-tab-label,.fb-discounts-tab{display:none!important}
+.fb-promos:empty{display:none}
+.fb-shop h1,.fb-shop p{overflow:hidden;text-overflow:ellipsis}
+.fb-price-regular{color:#191817}.fb-price-regular .fb-pay,.fb-price-regular>.fb-price-space{display:none}
+.scenario-panel{width:244px;max-width:244px}
+.scenario-control{white-space:normal}
+.scenario-tabbar-labels{margin-top:16px}
+.scenario-tabbar-labels[hidden]{display:none}
+.scenario-store,.scenario-store-trigger{width:220px}
+.scenario-store-trigger{height:40px;border-radius:14px;font-size:13px}
+.scenario-store-menu{top:46px;width:240px;max-height:300px;overflow:auto}
+.scenario-store-menu button{height:40px;font-size:13px}
+.scenario-store-group+.scenario-store-group{border-top:1px solid #442d0d14;margin-top:6px;padding-top:6px}
+[data-shop-design=kirill] .fb-shop{height:106px}
+[data-shop-design=kirill] .fb-stats{margin-top:16px;gap:24px}
+[data-shop-design=kirill] .fb-stats>span[data-stat-index="1"]{order:2}
+[data-shop-design=kirill] .fb-stats>span[data-stat-index="2"]{order:1}
+[data-shop-design=kirill] .fb-stats>span[data-stat-index="3"]{order:3}
+[data-shop-design=kirill] .fb-floating-nav>.fb-shop-pill{display:none}
+[data-shop-design=kirill] .fb-floating-nav>.fb-compact-search{display:flex!important;width:auto;max-width:calc(100% - 100px);height:32px;padding:0 12px 0 8px;gap:4px;font:400 13px/14px 'YS Text'}
+.fb-compact-search span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+[data-shop-design=kirill] .default-share-icon{display:none}
+[data-shop-design=kirill] .kirill-share-icon{display:block!important}
+[data-shop-design=kirill] .fb-bottom{height:84px}
+[data-shop-design=kirill] .fb-bottom nav{height:50px;padding:2px 2px 0}
+[data-shop-design=kirill] .fb-bottom nav>button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:48px;padding:0}
+[data-shop-design=kirill] .fb-discounts-tab{display:flex!important}
+[data-shop-design=kirill] .fb-tab-label{display:block!important;font:400 9px/10px 'YS Text';letter-spacing:.09px;color:rgba(29,25,19,.51)}
+[data-shop-design=kirill] [data-active] .fb-tab-label{color:#191817}
+[data-shop-design=kirill] .tab-icon{height:22px;width:24px}
+[data-shop-design=kirill] [data-fb-page=catalog] .tab-icon>img:first-child{display:none}
+[data-shop-design=kirill] .kirill-store-icon{display:block!important}
+.phone-preview [data-shop-design=kirill] .fb-bottom{height:calc(50px + env(safe-area-inset-bottom,0px))}
+[data-shop-design=kirill] .km-flow-tabs>button{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;padding:0}
+[data-shop-design=kirill] .km-flow-tabs>[data-km-section=catalog]>img:first-child{display:none}
+@media(max-width:700px){.scenario-panel{top:20px;left:24px}}
+
+.km-price-regular{color:#191817}.km-price-regular .km-card-pay,.km-price-regular .km-offer-pay{display:none}
+
+/* A single promotion fills the rail; multiple offers remain horizontally scrollable. */
+.fb-promo:only-child{width:100%;min-width:0}
+.fb-promo:only-child .fb-promo-label{flex:1;min-width:0;white-space:normal}
+.fb-promo:only-child .fb-promo-arrow{margin-left:auto}
+
+/* No empty trust row; tab badge uses the existing Market danger accent. */
+.fb-shop.fb-shop-no-stats:not(.fb-shop-compact),[data-shop-design=kirill] .fb-shop.fb-shop-no-stats:not(.fb-shop-compact){height:64px}
+.fb-cart-badge,.km-flow-tabs .count-badge{background:#f33}
+
+/* Lavka source CMS: preserve original art ratios, no crop or re-drawn labels. */
+.fb-delivery-trust{order:-1}
+.fb-source-banner{flex:none;width:316px;max-width:calc(100% - 16px);padding:0;border:0;background:none;border-radius:16px;overflow:hidden;scroll-snap-align:center}
+.fb-source-banner img,.fb-source-rail img{display:block;width:100%;height:100%;object-fit:contain}
+.fb-source-section{padding:16px 0 4px;background:white}
+.fb-source-section h2{font-size:20px;line-height:24px;font-weight:700;margin:0 16px 12px}
+.fb-source-rail{display:flex;gap:8px;overflow:auto;padding:0 16px;scrollbar-width:none}
+.fb-source-rail button{flex:none;width:144px;padding:0;border:0;border-radius:16px;overflow:hidden;background:none}
+.fb-source-rail button.is-wide{width:100%}
+.fabrika-app .fb-bottom.has-delivery{height:auto}
+.fabrika-app .fb-bottom>.fb-delivery.delivery-meter{display:block;height:auto;padding:8px;font:400 13px/14px 'YS Text',sans-serif;letter-spacing:normal;text-align:left}
+.fabrika-app .fb-bottom>.fb-delivery.delivery-meter:is([data-variant=free],[data-variant=fixed]){height:44px}
+.fabrika-app:has(.fb-bottom.has-delivery) .fb-scroll{padding-bottom:160px}
+[data-shop-design=kirill] .fb-bottom.has-delivery nav{height:50px}
+
+/* Generic shop image display must not reveal the meter’s alternate-theme asset. */
+.fabrika-app .fb-delivery .theme-dark-asset{display:none}
+/* Lavka shop meter: 8px inset, 6px from the scale to its caption. */
+.fabrika-app .fb-delivery[data-surface=shop] .dm-paid{gap:6px}
+.fabrika-app .fb-delivery[data-surface=shop] .dm-caption{margin-top:0;top:0}
+.fabrika-app .fb-delivery .dm-bar .dm-money{align-items:center}
+.fabrika-app .fb-bottom.has-delivery{border-top:.5px solid rgba(255,255,255,.15)}
+
+/* Figma 2360:83773: five equal tabs, centered icons, 48px row + safe area. */
+[data-shop-design=kirill][data-tabbar-labels=false] .fb-tab-label{display:none!important}
+[data-shop-design=kirill][data-tabbar-labels=false] .fb-bottom:not(.has-delivery){height:82px}
+[data-shop-design=kirill][data-tabbar-labels=false] .fb-bottom nav{height:48px;padding:0}
+[data-shop-design=kirill][data-tabbar-labels=false] .fb-bottom nav>button,
+[data-shop-design=kirill][data-tabbar-labels=false] .km-flow-tabs>button{justify-content:center;gap:0}
+[data-shop-design=kirill][data-tabbar-labels=false] .tab-icon{height:24px}
+.phone-preview [data-shop-design=kirill][data-tabbar-labels=false] .fb-bottom:not(.has-delivery){height:calc(48px + env(safe-area-inset-bottom,0px))}
+
+/* Compact search opens the same suggestion surface in the default branch. */
+.fb-floating-nav>.fb-kirill-share{display:none}
+[data-shop-design=kirill] .fb-floating-nav>.fb-default-search{display:none}
+[data-shop-design=kirill] .fb-floating-nav>.fb-kirill-share{display:grid}
+/* Figma 2364:90550: 115×115 at 393px, 8px gaps and 16px insets. */
+.fb-service-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:16px 16px 0;background:#fff}
+.fb-service-tiles>button,.fb-service-tiles>div{position:relative;aspect-ratio:1;min-width:0;padding:0;border:0;border-radius:16px;overflow:hidden;background:#f5f3f1;text-align:left}
+.fb-service-tiles img{display:block;width:100%;height:100%;object-fit:cover}
+.fb-service-tiles span{position:absolute;inset:12px 12px auto;font:500 13px/14px 'YS Text';letter-spacing:0;font-feature-settings:"lnum" 1,"pnum" 1;color:#21201f;white-space:pre-line}
+.fb-banners>.fb-source-banner:only-child{width:100%;max-width:none}
+.fb-banners>img:only-child{width:100%;height:auto}
+
+/* Exit branch, Figma 2399:11666. Search/listing retains one-step back. */
+.scenario-close-exit{margin-top:16px}
+.fb-favorites-heading{display:none}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-favorites-heading{display:flex;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:0}
+.fb-favorites-heading strong{font:500 16px/18px 'YS Text';letter-spacing:-.04px}
+.fb-favorites-heading span{font:400 13px/14px 'YS Text';color:rgba(29,25,19,.51)}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-toolbar{display:none}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-chrome{height:calc(var(--fb-top) + 44px)}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-scroll{top:calc(var(--fb-top) + 44px);padding-top:0}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-favorite-filters{height:44px;padding:8px 16px;gap:4px}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-grid{padding-inline:10px}
+[data-shop-collections=true] .fabrika-app[data-view=cart] .fb-scroll{padding-top:0}
+[data-shop-collections=true] .fabrika-app[data-view=cart] .checkout-button{display:none}
+[data-shop-collections=true] [data-fb-page=catalog]:not([data-active]) .shop-logo{color:#c2bfbc}
+[data-shop-collections=true] [data-fb-page=catalog]:not([data-active]) .shop-logo-image{filter:none;opacity:1}
+[data-shop-collections=true] [data-fb-page=catalog]:not([data-active]) .shop-logo-image>img{filter:var(--shop-logo-ink)}
+[data-shop-collections=true] [data-fb-page=catalog]:not([data-active]) .shop-logo-border{stroke-width:1;stroke:rgba(49,34,12,.16)}
+[data-shop-collections=true] .fb-bottom [data-active]:not([data-fb-page=catalog]) .tab-icon>img{filter:brightness(.32)}
+[data-close-exit=true] .fabrika-app[data-view=catalog]:not([data-searching=true]) .fb-toolbar{height:64px;padding:8px 8px 16px;gap:12px}
+[data-close-exit=true] .fabrika-app[data-view=catalog]:not([data-searching=true]) .fb-toolbar>.fb-toolbar-button{width:40px;padding:10px;background:rgba(248,247,245,.12)}
+[data-close-exit=true] .fabrika-app[data-view=catalog] .fb-scroll{padding-top:calc(var(--fb-top) + 64px)}
+[data-close-exit=true] .fabrika-app[data-view=catalog][data-header=full]:not([data-searching=true]) .fb-chrome{height:calc(var(--fb-top) + 64px)}
+[data-close-exit=true] .fb-floating-nav>.fb-compact-search{padding:0 10px}
+[data-close-exit=true] .fabrika-app[data-view=listing] .fb-floating-nav>.fb-compact-search{padding:0 12px 0 8px}
+/* The new flow's listing chips have the same 32px control height as Figma. */
+[data-close-exit=true] .fb-listing-filters .fb-filters{height:40px;padding:0 16px 8px}
+[data-close-exit=true] .fb-listing-filters .fb-filters button{height:32px}
+
+/* Favorites 2407:41314: existing card actions and split offer. */
+.fb-favorite-split{display:none}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-favorite-split{display:flex;gap:4px;font:400 11px/12px 'YS Text';height:16px;align-items:center}
+.fb-favorite-split b{font-weight:500}.fb-favorite-split span{color:rgba(29,25,19,.51)}
+[data-shop-collections=true] .fabrika-app[data-view=cart] .split-placeholder{display:none}
+[data-shop-collections=true] .fabrika-app[data-view=favorites] .fb-gallery{position:relative}
+
+/* Figma 2294:64741 and 2407:39718: original multicolor heart, no tint. */
+.fabrika-app .fb-heart img,.fabrika-app .cart-item-heart img{filter:none;opacity:1}
+.fabrika-app .cart-item{position:relative}
+.fabrika-app .cart-item-info{position:static}
+.fabrika-app button.cart-item-heart{position:absolute;top:2px;right:2px;width:32px;height:32px;padding:4px;border:0;background:none}
+.fabrika-app .cart-item-name{padding-right:24px}
+.fabrika-app .fb-add .count-badge{background:#f33;color:#fff}
+.fb-tab-glyph{display:contents}
+[data-shop-design=kirill] [data-fb-page=catalog] .fb-tab-glyph{display:none}
+
+/* Collection tabs start below the status area; shop navigation is home-only. */
+#phone[data-dark-sections=true] .fb-discounts-tab { display: flex !important; }
+#phone .fabrika-app[data-section-header=true] {
+  --section-top: var(--fb-top);
+  background: #fff;
+}
+#phone .fabrika-app[data-section-header=true] .fb-header { display: none; }
+#phone .fabrika-app[data-section-header=true] .fb-chrome {
+  height: var(--section-top);
+}
+#phone .fabrika-app[data-section-header=true] .fb-scroll {
+  top: 0;
+  bottom: 0;
+  padding: var(--section-top) 0 0;
+  overflow: auto;
+  background: #fff;
+}
+.fb-section-surface { display: contents; }
+[data-section-header=true] .fb-section-surface {
+  display: block;
+  min-height: 100%;
+  padding-bottom: 100px;
+  background: #fff;
+  border-radius: 0;
+  overflow: clip;
+}
+[data-section-header=true][data-view=cart] .fb-section-surface { padding-bottom: 0; }
+[data-section-header=true] .fb-cart { position: relative; }
+[data-section-header=true] .fb-cart .cart-header { height: 73px; padding-top: 3px; }
+[data-section-header=true] .cart-scroll { position: static; overflow: visible; }
+[data-section-header=true] .fb-cart .checkout-button {
+  position: sticky;
+  bottom: calc(68px + var(--home-height));
+  width: calc(100% - 48px);
+  margin: 0 24px;
+}
+#phone .fabrika-app[data-section-header=true] .fb-favorites-heading { display: none; }
+.fb-section-content-head { padding: 12px 16px 8px; text-align: center; }
+.fb-section-content-head h2 { font: 500 16px/18px 'YS Text', sans-serif; }
+.fb-section-content-head span { font: 400 13px/14px 'YS Text', sans-serif; color: rgba(29,25,19,.51); }
+
+/* The shop exit stays on the right when the root header collapses. */
+.fabrika-app[data-shop-root-header=true] .fb-floating-nav{justify-content:center}
+.fabrika-app[data-shop-root-header=true] .fb-floating-nav>[data-fb-back],
+.fabrika-app[data-shop-root-header=true] .fb-floating-nav>.fb-shop-pill,
+.fabrika-app[data-shop-root-header=true] .fb-floating-nav>.fb-default-search{display:none!important}
+.fabrika-app[data-shop-root-header=true] .fb-floating-nav>.fb-compact-search{display:flex!important;width:auto;max-width:calc(100% - 100px);height:32px;padding:0 12px 0 8px;gap:4px;font:400 13px/14px 'YS Text'}
+.fabrika-app[data-shop-root-header=true] .fb-floating-nav>.fb-kirill-share{display:grid;position:absolute;right:16px;top:0}
+
+/* Figma 2533:101331, h40 / Secondary / Default / Scroll=no. */
+.fabrika-app:not([data-shop-root-header=true]) .fb-toolbar>.fb-toolbar-button{width:40px;height:40px;padding:10px;flex:none;border:0;border-radius:20px;background:var(--basic-control-secondary,rgba(68,45,13,.08));box-shadow:none}
+.fabrika-app:not([data-shop-root-header=true]) .fb-toolbar>.fb-search{background:var(--basic-control-secondary,rgba(68,45,13,.08))}
+
+/* Figma 2293:64456: centered 40px listing actions without a secondary surface.
+   The suggestion Back action uses the same plain surface. */
+.fabrika-app[data-view=listing]:not([data-searching=true]) .fb-toolbar>.fb-toolbar-button{width:40px;height:40px;padding:10px;background:transparent;border-radius:20px}
+/* Figma uses a 20px instance of the 16px master; keep the SVG intrinsic size. */
+.fabrika-app[data-view=listing]:not([data-searching=true]) .fb-toolbar>.fb-toolbar-button>img{transform:scale(1.25)}
+
+/* Suggestions are an input destination, without a Share action. */
+.fabrika-app[data-searching=true] .fb-toolbar>[data-fb-header-action]{display:none}
+
+/* Suggestions: plain Back action, matching the separate listing. */
+.fabrika-app[data-searching=true] .fb-toolbar>[data-fb-back]{background:transparent;box-shadow:none}
+.fabrika-app[data-searching=true] .fb-toolbar>[data-fb-back]>img{transform:scale(1.25)}
+
+/* Favorites uses the same dark Search + Share header as the shop home. */
+#phone .fabrika-app[data-view=favorites][data-section-header=true]{--section-top:calc(var(--fb-top) + 60px);background:var(--fb-nav-bg)}
+#phone .fabrika-app[data-view=favorites][data-section-header=true] .fb-header{display:block}
+#phone .fabrika-app[data-view=favorites] .fb-toolbar{display:flex;height:60px;padding:8px 16px 12px}
+#phone .fabrika-app[data-view=favorites][data-section-header=true] .fb-scroll{background:var(--fb-nav-bg)}
+#phone .fabrika-app[data-view=favorites][data-section-header=true] .fb-section-surface{border-radius:24px 24px 0 0}
+#phone .fabrika-app[data-view=favorites][data-header=compact] .fb-chrome{height:calc(var(--fb-top) + 48px)}

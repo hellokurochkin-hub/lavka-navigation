@@ -1,0 +1,102 @@
+:root {
+  color: var(--basic-content-text-primary);
+  font-family: var(--font-family-ys-text);
+  font-synthesis: none;
+  font-feature-settings: "lnum" 1, "pnum" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--scene-background);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background-color: var(--scene-background);
+  background-image: radial-gradient(circle, var(--scene-dot-color) var(--scene-dot-radius), transparent var(--scene-dot-radius));
+  background-size: var(--scene-grid-size) var(--scene-grid-size);
+}
+img { display: block; }
+p, h1 { margin: 0; }
+.workspace {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--scene-gap);
+  padding: var(--scene-padding);
+}
+.device-space {
+  position: relative;
+  width: calc((var(--screen-width) + 2 * var(--frame-width)) * var(--device-scale));
+  height: calc((var(--screen-height) + 2 * var(--frame-width)) * var(--device-scale));
+  flex: none;
+}
+.device {
+  position: absolute;
+  width: calc(var(--screen-width) + 2 * var(--frame-width));
+  height: calc(var(--screen-height) + 2 * var(--frame-width));
+  zoom: var(--device-scale);
+  transform-origin: top left;
+  border: var(--frame-width) solid var(--frame-color);
+  border-radius: calc(var(--screen-radius) + var(--frame-width));
+  background: var(--frame-color);
+  box-shadow: 0 0 0 1px #ffffff18;
+}
+.viewport {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  width: var(--screen-width);
+  height: var(--screen-height);
+  border-radius: var(--screen-radius);
+  overflow: hidden;
+  background: var(--basic-background-bg-secondary);
+}
+.status-bar { height: var(--status-height); position: relative; flex: none; }
+.status-time { position: absolute; left: 0; top: 0; width: 138px; height: 54px; }
+.status-levels { position: absolute; right: 0; top: 0; width: 143px; height: 54px; }
+.dynamic-island {
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 125px;
+  height: 36.667px;
+  border-radius: 19px;
+  background: #000;
+}
+.screen-content { flex: 1; min-height: 0; position: relative; overflow: auto; }
+.home-indicator {
+  height: var(--home-height);
+  flex: none;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 8px;
+}
+.home-indicator > span { width: 133px; height: 5px; background: #000; border-radius: 3px; }
+.playback-toggle {
+  flex: none;
+  min-width: 126px;
+  min-height: var(--control-height);
+  padding: 0 20px;
+  border: 1px solid #ffffff18;
+  border-radius: 24px;
+  background: #202020;
+  color: #aaa;
+  font: 400 13px/16px var(--font-family-ys-text);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.playback-toggle:hover { background: #2a2a2a; color: #ccc; }
+.playback-toggle:focus-visible { outline: 2px solid #888; outline-offset: 4px; }
+.playback-toggle:disabled { opacity: .4; cursor: default; }
+.runtime-message { color: #eee; text-align: center; font-size: 14px; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+/* Layout zoom redraws text at the fitted size instead of scaling a bitmap. */
+@supports not (zoom: 1) {
+  .device { transform: scale(var(--device-scale)); }
+}

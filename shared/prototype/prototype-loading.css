@@ -1,0 +1,13 @@
+/* Inlined in <head>: first paint must not depend on a stylesheet/module request. */
+html[data-prototype-state]{background:#fff}
+html[data-prototype-state="loading"] body> :not(.prototype-boot),html[data-prototype-state="error"] body> :not(.prototype-boot){visibility:hidden!important}
+.prototype-boot{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#fff;color:#191817;font:16px/1.5 system-ui,sans-serif}
+.prototype-loading-dot{display:block;width:30px;height:30px;border-radius:50%;background:#000;animation:prototype-pulse 1s ease-in-out infinite}
+.prototype-loading-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.prototype-loading-error{display:none;text-align:center;padding:24px}
+.prototype-loading-error a{color:inherit;text-underline-offset:3px}
+html[data-prototype-state="error"] .prototype-loading-dot,html[data-prototype-state="error"] .prototype-loading-label{display:none}
+html[data-prototype-state="error"] .prototype-loading-error{display:block}
+html[data-prototype-state="revealing"] .prototype-boot,html[data-prototype-state="ready"] .prototype-boot{display:none}
+@keyframes prototype-pulse{0%,100%{transform:scale(.72);opacity:.42}50%{transform:scale(1.12);opacity:1}}
+@media(prefers-reduced-motion:reduce){.prototype-loading-dot{animation:none}}

@@ -1,0 +1,28 @@
+/* Embedded Obzory na KM viewer. Store snippets have 20px on both sides vertically. */
+*{box-sizing:border-box}html,body,.viewport{margin:0;width:100%;height:100%;overflow:hidden;background:#000;font-family:'YS Text',sans-serif}
+button{border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+.review-viewer{--viewer-height:100%}.review-feed{padding:0}.review-feed:focus{outline:none}
+.review-slide{height:100%;margin:0}.review-footer{height:132px;padding:20px}
+.review-footer>.market-list-snippet{height:92px}.review-content{background:#262626}.review-content>img.review-photo{width:100%;height:100%;object-fit:cover}
+.review-visual-tap{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.review-description,.review-side-actions,.review-segments,.review-bottom-fade{pointer-events:none}
+.review-playback{z-index:2}.review-slide.is-playing .review-playback{display:none}
+.review-initial{display:grid;place-items:center;border-radius:50%;width:32px;height:32px;background:#545351;color:#fff;font-size:13px}
+.review-top-fade{background:linear-gradient(to bottom,#000a 0,#0009 80px,transparent);z-index:2}
+.review-navbar{z-index:3}.review-navbar>.review-market-logo{position:absolute;left:50%;top:67.5px;transform:translateX(-50%);width:86px;height:15px}.review-caption{height:auto;min-height:18px}
+.market-list-snippet .count-badge{position:absolute;right:-1px;top:-6px;min-width:16px;height:16px;border:1px solid #fff;border-radius:12px;padding:0 3px;color:#fff;background:#f33;font:500 10px/14px 'YS Text',sans-serif}
+.phone-preview .review-viewer{--viewer-height:100%}.phone-preview .review-navbar>.review-market-logo{top:14.5px}
+.tap-feedback{pointer-events:none;position:fixed;width:18px;height:18px;border-radius:50%;background:#ffffff40;z-index:8}
+
+/* Source: skidki-v-obzorah, SjZgmA4m7JDiV8QH7I0e29 / 199:35430 + 2013:41266.
+   Same _list-app composition without the Sale badge; retain the shop viewer's 20px footer spacing. */
+.market-list-snippet--shop-review .list-snippet-gallery>img{object-fit:contain;background:#f5f3f1}
+.market-list-snippet--shop-review .list-snippet-gallery:after{border-color:rgba(49,34,12,.16)}
+.market-list-snippet--shop-review .list-snippet-description{padding-right:16px}
+.market-list-snippet--shop-review .list-snippet-pay{font-family:'YS Text Variable','YS Text',sans-serif;font-optical-sizing:none;font-variation-settings:'opsz' 20,'wdth' 100}
+.market-list-snippet--shop-review .list-snippet-favorite{top:10px;right:6px}
+.market-list-snippet--shop-review .list-snippet-favorite[aria-pressed=true]{background:none;border-radius:0}
+.market-list-snippet--shop-review .list-snippet-favorite[aria-pressed=true]>img{filter:none;content:url('../shared/market-snippets/assets/list-night/review-favorite-active.svg')}
+.market-list-snippet--shop-review .list-snippet-basket-shape{border-radius:13px}
+.market-list-snippet--shop-review .count-badge{top:-4px;right:-3px;background:#ff542d;border:0;min-width:14px;height:14px;padding:1px 4px;font:500 10px/12px 'YS Text',sans-serif}

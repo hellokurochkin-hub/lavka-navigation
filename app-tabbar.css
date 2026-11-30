@@ -1,0 +1,7 @@
+.app-tabbar{position:absolute;z-index:14;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -1px 10px #0000000d;transform:translateY(100%);visibility:hidden;transition:transform 220ms cubic-bezier(.22,1,.36,1),visibility 220ms;pointer-events:none}
+.app-tabbar[data-visible=true]{transform:translateY(0);visibility:visible;pointer-events:auto}
+.app-tabbar-row{display:flex;height:48px;border-top:.5px solid #ffffff26;box-shadow:0 -1px 5px #0000000d}
+.app-tabbar-row>button{flex:1;min-width:0;height:48px;display:grid;place-items:center;border:0;padding:0;background:none}
+.app-tabbar-row img{display:block;flex:none}
+.app-tabbar-safe-area{height:var(--home-height,34px)}
+@media(prefers-reduced-motion:reduce){.app-tabbar{transition:none}}

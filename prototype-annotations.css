@@ -1,0 +1,31 @@
+/* Real italic face: font-synthesis remains disabled throughout the prototype. */
+@font-face{font-family:'YS Text';src:url('assets/fonts/ys-text-italic.woff2') format('woff2');font-style:italic;font-weight:400;font-display:block}
+.scenario-panel{position:fixed;left:var(--scenario-panel-left,36px);top:36px;z-index:120;width:180px;max-width:180px}
+.scenario-description{margin:12px 0 0;color:#8c8a87;font:italic 400 11px/15px 'YS Text',sans-serif}
+.scenario-control{position:relative;display:flex;align-items:center;gap:12px;white-space:nowrap;color:#191817;font:400 13px/18px 'YS Text',sans-serif;cursor:pointer;user-select:none}
+.scenario-control input{position:absolute;opacity:0;width:32px;height:20px;margin:0}
+.scenario-switch{position:relative;width:32px;height:20px;border-radius:10px;background:#dedddb;flex:none}
+.scenario-switch::after{content:'';position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0002;transition:transform .15s}
+.scenario-control input:checked+.scenario-switch{background:#191817}
+.scenario-control input:checked+.scenario-switch::after{transform:translateX(12px)}
+.scenario-control input:focus-visible+.scenario-switch{outline:2px solid #191817;outline-offset:3px}
+
+/* External prototype controls: the product keeps its own styles and state. */
+.scenario-control input{z-index:1;cursor:pointer}
+html:not(.phone-preview) .device-space{left:var(--scenario-device-shift,0px)}
+@media(max-width:700px){html:not(.phone-preview) .workspace{padding-top:128px}.scenario-panel{top:24px;left:24px;max-width:280px}}
+.phone-preview{--scenario-control-height:86px}
+.phone-preview .scenario-panel{width:auto;left:0;right:0;top:0;max-width:none;height:var(--scenario-control-height);padding:12px 18px;background:#fff;box-sizing:border-box}
+.phone-preview .scenario-description{margin-top:8px}
+.phone-preview .workspace{position:fixed;top:var(--scenario-control-height);left:0;right:0;min-height:0;height:calc(var(--app-viewport-height,100dvh) - var(--scenario-control-height))}
+.phone-preview .device-space,.phone-preview .device,.phone-preview .viewport{height:calc(var(--app-viewport-height,100dvh) - var(--scenario-control-height))!important}
+@media(prefers-reduced-motion:reduce){.scenario-switch::after{transition:none}}
+
+/* The mounted prototype keeps its geometry, data and scroll while it is hidden. */
+.annotation-stage{position:relative}
+/* Opacity on the whole device also hides children with explicit visibility:visible. */
+.annotation-stage[data-annotation-state="loading"]>.annotation-content{visibility:hidden;opacity:0;pointer-events:none}
+.annotation-loader{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.annotation-loader[hidden]{display:none}
+.annotation-loading-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.scenario-control input:disabled{cursor:wait}
