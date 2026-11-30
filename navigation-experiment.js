@@ -17,7 +17,7 @@ export function setupNavigationExperiment({exit,navigate,getPage,showShop}) {
  const glassEnabled=true;
  const bottomCloseEnabled=true;
  const navbarExitEnabled=url.searchParams.get('nav-exit')==='1';
- let selected=STAND_STORE_IDS.find(id=>url.hash.startsWith('#'+id+'/'))||'fabrika';
+ let selected=STAND_STORE_IDS.find(id=>url.hash.startsWith('#'+id+'/'))||'market-163880634';
  if(!new RegExp('^#'+selected+'/(catalog|listing|favorites|cart|discounts|reviews|product/)').test(url.hash))url.hash=selected+'/catalog';
  history.replaceState(history.state,'',url);
  const panel=document.createElement('aside');panel.className='scenario-panel';panel.setAttribute('aria-label','Стенд');

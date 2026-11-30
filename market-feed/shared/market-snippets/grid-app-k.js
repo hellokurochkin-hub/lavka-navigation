@@ -1,7 +1,7 @@
 // Local web adapter of Сниппеты К+ → grid-app-k+ / themes=grid_full.
 // Figma: 7hlczqvz9K5VYf9SvSxuiz, instance4096:56259, component1466:46871.
 // This is not an import of native Market UIKit.
-const assets='/shared/market-snippets/assets/';
+const assets=new URL('./assets/',import.meta.url).href;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=(name,size)=>`<img src="${assets}${name}.svg" width="${size}" height="${size}" alt="">`;
 const number=n=>Math.round(n).toLocaleString('ru-RU');

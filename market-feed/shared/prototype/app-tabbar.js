@@ -1,5 +1,5 @@
 // Local browser composition of Figma sample_bottom 8034:7239; not a native DS import.
 const tabs=[['home','Главная',24],['grocery','Лавка',24],['pay','Пэй',49],['favorite','Избранное',24],['basket','Корзина',24],['profile','Профиль',24]];
-export function renderAppTabbar(assetPath='/shared/prototype/assets/tabbar',{bank=false,current='home'}={}) {
+export function renderAppTabbar(assetPath=new URL('./assets/tabbar',import.meta.url).href,{bank=false,current='home'}={}) {
  return `<nav class="app-tabbar" aria-label="Разделы Маркета" data-visible="false" aria-hidden="true" inert data-node-id="${bank?'8002:20807':'8034:7239'}"><div class="app-tabbar-row">${tabs.map(([id,label,width])=>`<button type="button" data-tab="${id}" aria-label="${bank&&id==='pay'?'Банк':label}"${id===current?' aria-current="page"':''}>${bank&&id==='pay'?`<img src="${assetPath}/bank.svg" width="48" height="24" alt="">`:`<img src="${assetPath}/${id}.svg" width="${width}" height="24" alt="">`}${id==='basket'?'<span class="tab-cart-count" hidden></span>':''}</button>`).join('')}</div><div class="app-tabbar-safe-area" aria-hidden="true"></div></nav>`;
 }

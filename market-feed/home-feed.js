@@ -1,4 +1,4 @@
-import {renderGridAppK} from '../shared/market-snippets/grid-app-k.js';
+import {renderGridAppK} from '../shared/market-snippets/grid-app-k.js?v=20261130-2';
 import {HOME_ROWS,HOME_COLUMNS,HOME_ROWS_BEFORE_SHELF} from './model.js';
 import {MARKET_PROMOTIONS} from './promotion.js';
 const asset=(name,width,height=width)=>`<img src="assets/figma/home/${name}" width="${width}" height="${height}" alt="">`;

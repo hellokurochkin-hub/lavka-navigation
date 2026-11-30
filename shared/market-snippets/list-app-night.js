@@ -2,7 +2,7 @@ import {PRODUCT_DETAILS_ENABLED} from '../../prototype-features.js';
 // Local adapter: _list-app / list_small, Theme=Night Static.
 // Figma ATlyEj1mHFxS7H5KfnHA3D / 6027:14144 + favorite overlay 6027:14145.
 // Favorite and basket are separate actions; this is not native Market UIKit.
-const assets='/shared/market-snippets/assets/list-night/';
+const assets=new URL('./assets/list-night/',import.meta.url).href;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=(name,size)=>`<img src="${assets}${name}.svg" width="${size}" height="${size}" alt="">`;
 function deliveryMarkup(delivery){

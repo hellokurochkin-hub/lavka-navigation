@@ -1,7 +1,7 @@
 // Shop entry for the viewer from obzory-na-km (Figma 6131:38282).
 import {STORE_PROFILES} from '../store-profiles.js';
 import {isLavkaStore} from '../prototype-features.js';
-import {renderListAppNight} from '../shared/market-snippets/list-app-night.js?v=20261126-1';
+import {renderListAppNight} from '../shared/market-snippets/list-app-night.js?v=20261130-2';
 import {updateCartBadge} from '../shared/market-snippets/cart-badge.js';
 import {bindViewerControls} from '../shared/prototype/viewer-controls.js';
 import {setupMobilePreview} from '../mobile-preview.js?v=20261130-1';
