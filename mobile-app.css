@@ -50,11 +50,25 @@ html.phone-preview.keyboard-open :is(.app-tabbar,.bottom-dock) { visibility:hidd
   html.phone-preview .km-hero>img { height:100%; }
 }
 
-/* Match the real iPhone safe area to the dark shop header, without fake clocks. */
-html.phone-preview, html.phone-preview body { background:#191817; }
+/* Dark belongs only to the expanded shop header. The bottom canvas stays white. */
+html.phone-preview, html.phone-preview body { background:#fff; }
 html.phone-preview::before {
   content:''; position:fixed; inset:0 0 auto; height:var(--phone-safe-top);
-  background:#191817; pointer-events:none; z-index:100;
+  background:#fff; pointer-events:none; z-index:100;
+}
+html.phone-preview[data-phone-chrome=dark]::before { background:#191817; }
+html.phone-preview[data-phone-chrome=viewport]::before {
+  background:rgba(255,255,255,.08);
+  -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+}
+html.phone-preview #phone>.fabrika-app,
+html.phone-preview #phone>.fabrika-app>.fb-scroll { background:#fff!important; }
+html.phone-preview #phone>.fabrika-app[data-header=compact]>.fb-chrome::after {
+  background:linear-gradient(rgba(255,255,255,.08),transparent);
+}
+/* Full-width listing/suggest toolbars have no internal top padding. */
+html.phone-preview #phone>.fabrika-app:is([data-view=listing],[data-searching=true]) {
+  --fb-top:calc(var(--phone-safe-top) + 8px);
 }
 
 /* The shop content participates in document flow. Only navigation is fixed. */

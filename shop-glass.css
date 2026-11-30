@@ -95,3 +95,7 @@
 
 /* The delivery meter retains its state while the added-product panel replaces it. */
 #phone .fabrika-app .fb-bottom.has-cart-preview>.fb-delivery{display:none}
+
+/* Keep the glass material without the dark outer halo around the lower dock. */
+#phone[data-glass-tabbar=true] .fb-bottom{--glass-shadow:none;--market-tab-shadow:none}
+#phone[data-glass-tabbar=true] .fb-cart-preview:not([hidden]){box-shadow:none}

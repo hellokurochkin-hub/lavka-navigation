@@ -1,4 +1,5 @@
 import './prototype-reset.js';
+import {setupPhoneBrowserChrome} from './phone-browser-chrome.js';
 import {shareShop} from './shop-share.js';
 import {STAND_STORE_IDS} from './store-profiles.js?v=20261118-1';
 import {PRODUCT_DETAILS_ENABLED} from './prototype-features.js';
@@ -21,8 +22,7 @@ const $=selector=>document.querySelector(selector);
 setupMobilePreview();
 setupPresentation();
 setupTheme();
-// Browser chrome belongs to the phone presentation, not the product light theme.
-if(document.documentElement.classList.contains('phone-preview'))document.querySelector('meta[name="theme-color"]').content='#191817';
+setupPhoneBrowserChrome();
 const cart=createCart();
 const deliveryMeter=createDeliveryMeter($('#delivery-progress'));
 const addedPanel=createAddedPanel({dock:$('#bottom-dock'),panel:$('#added-product'),meter:$('#delivery-progress')});
